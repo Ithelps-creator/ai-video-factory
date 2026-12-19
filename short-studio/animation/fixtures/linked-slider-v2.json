@@ -1,0 +1,166 @@
+{
+  "version": 2,
+  "name": "Coupled crank and guided slider",
+  "duration": 3,
+  "background": {
+    "kind": "linear",
+    "from": [
+      0,
+      0
+    ],
+    "to": [
+      540,
+      960
+    ],
+    "stops": [
+      {
+        "offset": 0,
+        "color": "#203248"
+      },
+      {
+        "offset": 1,
+        "color": "#090d18"
+      }
+    ]
+  },
+  "subjects": [
+    "shaft",
+    "sled"
+  ],
+  "nodes": [
+    {
+      "id": "track",
+      "kind": "r",
+      "geom": [
+        335,
+        25
+      ],
+      "color": "#37485e",
+      "at": [
+        285,
+        530
+      ],
+      "edge": "#7390ad",
+      "sw": 2
+    },
+    {
+      "id": "stand",
+      "kind": "r",
+      "geom": [
+        110,
+        170
+      ],
+      "color": "#23384a",
+      "at": [
+        163,
+        475
+      ],
+      "edge": "#668397",
+      "sw": 2
+    },
+    {
+      "id": "shaft",
+      "kind": "g",
+      "at": [
+        163,
+        421
+      ],
+      "keys": {
+        "a": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            360
+          ]
+        ]
+      }
+    },
+    {
+      "id": "disk",
+      "kind": "e",
+      "geom": [
+        60,
+        60
+      ],
+      "color": "#2f777b",
+      "at": [
+        0,
+        0
+      ],
+      "parent": "shaft",
+      "edge": "#aef3e1",
+      "sw": 3
+    },
+    {
+      "id": "pin",
+      "kind": "e",
+      "geom": [
+        15,
+        15
+      ],
+      "color": "#ffd876",
+      "at": [
+        43,
+        0
+      ],
+      "parent": "shaft"
+    },
+    {
+      "id": "mark",
+      "kind": "r",
+      "geom": [
+        58,
+        9
+      ],
+      "color": "#6accbf",
+      "at": [
+        -16,
+        0
+      ],
+      "parent": "shaft"
+    },
+    {
+      "id": "sled",
+      "kind": "r",
+      "geom": [
+        107,
+        53
+      ],
+      "color": "#e9ae62",
+      "at": [
+        363,
+        500
+      ],
+      "edge": "#fff0b0",
+      "sw": 2
+    }
+  ],
+  "links": [
+    {
+      "from": {
+        "id": "pin"
+      },
+      "to": {
+        "id": "sled"
+      },
+      "color": "#ffdf98",
+      "width": 11,
+      "layer": "front"
+    }
+  ],
+  "constraints": [
+    {
+      "id": "sled",
+      "driver": {
+        "id": "pin"
+      },
+      "axis": "x",
+      "rail": 500,
+      "length": 187,
+      "side": 1
+    }
+  ]
+}

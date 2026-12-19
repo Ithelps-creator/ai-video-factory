@@ -1,0 +1,612 @@
+{
+  "background": "#0C1424",
+  "duration": 6,
+  "links": [],
+  "name": "Reduced Tidal Range",
+  "nodes": [
+    {
+      "id": "header_grp",
+      "kind": "group",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 270,
+        "y": 70
+      }
+    },
+    {
+      "fill": "#FFFFFF",
+      "id": "title_text",
+      "kind": "text",
+      "parent": "header_grp",
+      "size": 24,
+      "text": "WITHOUT THE MOON",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "fill": "#6FA8DC",
+      "id": "subtitle_text",
+      "kind": "text",
+      "parent": "header_grp",
+      "size": 16,
+      "text": "Tidal Range Shrinks Significantly",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 28
+      }
+    },
+    {
+      "id": "cliff_grp",
+      "kind": "group",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 90,
+        "y": 550
+      }
+    },
+    {
+      "fill": "#2C3444",
+      "id": "cliff_base",
+      "kind": "rect",
+      "parent": "cliff_grp",
+      "stroke": "#1E2430",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 80
+      },
+      "w": 180,
+      "width": 2,
+      "h": 160
+    },
+    {
+      "fill": "#3D485C",
+      "id": "cliff_ledge",
+      "kind": "polygon",
+      "parent": "cliff_grp",
+      "points": [
+        [
+          -90,
+          -180
+        ],
+        [
+          20,
+          -180
+        ],
+        [
+          70,
+          -40
+        ],
+        [
+          40,
+          160
+        ],
+        [
+          -90,
+          160
+        ]
+      ],
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "fill": "#276235",
+      "id": "grass_top",
+      "kind": "rect",
+      "parent": "cliff_grp",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": -35,
+        "y": -180
+      },
+      "w": 110,
+      "h": 12
+    },
+    {
+      "id": "gauge_grp",
+      "kind": "group",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 190,
+        "y": 530
+      }
+    },
+    {
+      "fill": "#1F2937",
+      "id": "gauge_pole",
+      "kind": "rect",
+      "parent": "gauge_grp",
+      "stroke": "#4B5563",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 0
+      },
+      "w": 14,
+      "width": 1,
+      "h": 300
+    },
+    {
+      "fill": "#E5E7EB",
+      "id": "tick_top",
+      "kind": "rect",
+      "parent": "gauge_grp",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": -140
+      },
+      "w": 22,
+      "h": 3
+    },
+    {
+      "fill": "#E5E7EB",
+      "id": "tick_mid_top",
+      "kind": "rect",
+      "parent": "gauge_grp",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": -50
+      },
+      "w": 18,
+      "h": 3
+    },
+    {
+      "fill": "#E5E7EB",
+      "id": "tick_mid_bot",
+      "kind": "rect",
+      "parent": "gauge_grp",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 50
+      },
+      "w": 18,
+      "h": 3
+    },
+    {
+      "fill": "#E5E7EB",
+      "id": "tick_bot",
+      "kind": "rect",
+      "parent": "gauge_grp",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 140
+      },
+      "w": 22,
+      "h": 3
+    },
+    {
+      "id": "markers_group",
+      "kind": "group",
+      "tracks": {
+        "opacity": [
+          {
+            "at": 0,
+            "value": 1
+          },
+          {
+            "at": 0.35,
+            "ease": "smooth",
+            "value": 1
+          },
+          {
+            "at": 0.5,
+            "ease": "smooth",
+            "value": 0.2
+          },
+          {
+            "at": 1,
+            "value": 0.2
+          }
+        ]
+      },
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 240,
+        "y": 530
+      }
+    },
+    {
+      "closed": false,
+      "id": "line_past_high",
+      "kind": "line",
+      "parent": "markers_group",
+      "points": [
+        [
+          -10,
+          -140
+        ],
+        [
+          220,
+          -140
+        ]
+      ],
+      "stroke": "#EF4444",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 0
+      },
+      "width": 2
+    },
+    {
+      "closed": false,
+      "id": "line_past_low",
+      "kind": "line",
+      "parent": "markers_group",
+      "points": [
+        [
+          -10,
+          140
+        ],
+        [
+          220,
+          140
+        ]
+      ],
+      "stroke": "#EF4444",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 0
+      },
+      "width": 2
+    },
+    {
+      "fill": "#FCA5A5",
+      "id": "txt_past_range",
+      "kind": "text",
+      "parent": "markers_group",
+      "size": 13,
+      "text": "PREVIOUS TIDAL RANGE",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 100,
+        "y": -152
+      }
+    },
+    {
+      "id": "new_markers_group",
+      "kind": "group",
+      "tracks": {
+        "opacity": [
+          {
+            "at": 0,
+            "value": 0
+          },
+          {
+            "at": 0.45,
+            "ease": "smooth",
+            "value": 0
+          },
+          {
+            "at": 0.6,
+            "ease": "smooth",
+            "value": 1
+          },
+          {
+            "at": 1,
+            "value": 1
+          }
+        ]
+      },
+      "transform": {
+        "opacity": 0,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 240,
+        "y": 530
+      }
+    },
+    {
+      "closed": false,
+      "id": "line_new_high",
+      "kind": "line",
+      "parent": "new_markers_group",
+      "points": [
+        [
+          -10,
+          -50
+        ],
+        [
+          220,
+          -50
+        ]
+      ],
+      "stroke": "#10B981",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 0
+      },
+      "width": 2
+    },
+    {
+      "closed": false,
+      "id": "line_new_low",
+      "kind": "line",
+      "parent": "new_markers_group",
+      "points": [
+        [
+          -10,
+          50
+        ],
+        [
+          220,
+          50
+        ]
+      ],
+      "stroke": "#10B981",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 0
+      },
+      "width": 2
+    },
+    {
+      "fill": "#6EE7B7",
+      "id": "txt_new_range",
+      "kind": "text",
+      "parent": "new_markers_group",
+      "size": 13,
+      "text": "NEW SMALLER RANGE (SOLAR TIDES ONLY)",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 90,
+        "y": -62
+      }
+    },
+    {
+      "id": "water_body",
+      "kind": "group",
+      "tracks": {
+        "y": [
+          {
+            "at": 0,
+            "value": 670
+          },
+          {
+            "at": 0.22,
+            "ease": "smooth",
+            "value": 390
+          },
+          {
+            "at": 0.45,
+            "ease": "smooth",
+            "value": 670
+          },
+          {
+            "at": 0.65,
+            "ease": "smooth",
+            "value": 580
+          },
+          {
+            "at": 0.85,
+            "ease": "smooth",
+            "value": 480
+          },
+          {
+            "at": 1,
+            "ease": "smooth",
+            "value": 580
+          }
+        ]
+      },
+      "transform": {
+        "opacity": 0.85,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 340,
+        "y": 670
+      }
+    },
+    {
+      "fill": "#1E40AF",
+      "id": "water_rect",
+      "kind": "rect",
+      "parent": "water_body",
+      "transform": {
+        "opacity": 0.8,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 200
+      },
+      "w": 400,
+      "h": 400
+    },
+    {
+      "fill": "#3B82F6",
+      "id": "water_surface",
+      "kind": "rect",
+      "parent": "water_body",
+      "transform": {
+        "opacity": 0.9,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 0
+      },
+      "w": 400,
+      "h": 5
+    },
+    {
+      "id": "water_crest_1",
+      "kind": "ellipse",
+      "parent": "water_body",
+      "rx": 55,
+      "ry": 8,
+      "stroke": "#93C5FD",
+      "transform": {
+        "opacity": 0.7,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": -100,
+        "y": -2
+      },
+      "width": 2
+    },
+    {
+      "id": "water_crest_2",
+      "kind": "ellipse",
+      "parent": "water_body",
+      "rx": 65,
+      "ry": 8,
+      "stroke": "#93C5FD",
+      "transform": {
+        "opacity": 0.7,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 70,
+        "y": -2
+      },
+      "width": 2
+    },
+    {
+      "id": "coast_note_grp",
+      "kind": "group",
+      "tracks": {
+        "opacity": [
+          {
+            "at": 0,
+            "value": 0
+          },
+          {
+            "at": 0.65,
+            "ease": "smooth",
+            "value": 0
+          },
+          {
+            "at": 0.8,
+            "ease": "smooth",
+            "value": 1
+          },
+          {
+            "at": 1,
+            "value": 1
+          }
+        ]
+      },
+      "transform": {
+        "opacity": 0,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 270,
+        "y": 870
+      }
+    },
+    {
+      "fill": "#111827",
+      "id": "note_box",
+      "kind": "rect",
+      "parent": "coast_note_grp",
+      "stroke": "#374151",
+      "transform": {
+        "opacity": 0.9,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 0
+      },
+      "w": 440,
+      "width": 1,
+      "h": 56
+    },
+    {
+      "fill": "#F9FAFB",
+      "id": "note_text",
+      "kind": "text",
+      "parent": "coast_note_grp",
+      "size": 15,
+      "text": "Exact changes vary by bay shape and ocean depth.",
+      "transform": {
+        "opacity": 1,
+        "rotation": 0,
+        "sx": 1,
+        "sy": 1,
+        "x": 0,
+        "y": 5
+      }
+    }
+  ],
+  "version": 1
+}

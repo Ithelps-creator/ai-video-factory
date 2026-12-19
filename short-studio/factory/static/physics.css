@@ -1,0 +1,133 @@
+#physics h1 {margin:0 0 1rem}
+.ps-grid {display:grid;grid-template-columns:minmax(155px,1fr) minmax(235px,1.35fr) minmax(170px,1fr);gap:1.1rem}
+.ps-tools {display:flex;flex-wrap:wrap;align-items:center;gap:.55rem}
+.ps-stack,.ps-stack label,#ps-basic,#ps-advanced {display:grid;gap:.55rem}
+#physics input:not([type=checkbox]),#physics select {max-width:100%;min-height:1.9rem}
+#physics input[type=number] {width:100%;min-width:4rem}
+#physics .ps-tools input[type=number] {width:6rem}
+#physics label:has(input[type=checkbox]) {display:flex;gap:.4rem;align-items:center}
+.ps-stage {min-width:0;text-align:center}
+.ps-stage>img,.ps-stage>video {width:auto;max-width:100%;height:min(55vh,530px);aspect-ratio:9/16;object-fit:contain;background:#151016}
+.ps-stage audio {width:100%}
+.ps-stage .ps-tools {justify-content:center;margin:.7rem 0}
+#ps-comparison {display:flex;gap:.35rem}
+#ps-comparison[hidden] {display:none}
+#ps-comparison figure {margin:0;flex:1;min-width:0;font-size:.75rem}
+#ps-comparison img {width:100%;display:block}
+.ps-music {margin:1.5rem 0}
+#ps-wave {display:block;width:100%;background:#16151a;cursor:crosshair;touch-action:none}
+#ps-status {min-height:1.35rem;overflow-wrap:anywhere}
+.ps-record {display:flex;flex-wrap:wrap;gap:.55rem;padding:.55rem 0;border-bottom:1px solid #39353f}
+.ps-record span {min-width:12rem;flex:1}
+@media(max-width:860px){.ps-grid{grid-template-columns:1fr 1fr}.ps-stage{grid-row:1;grid-column:1/-1}}
+#rv-panel summary {cursor:pointer}
+.rv-grid {display:grid;grid-template-columns:minmax(230px,1fr) minmax(270px,1.1fr);gap:1.4rem;margin-top:.8rem}
+.rv-fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+#rv-video {height:min(45vh,425px);max-width:100%;justify-self:center;background:#151016}
+#rv-wave,#rv-decay {width:100%;display:block;background:#16151a}
+#rv-state {min-height:1.3rem}
+#rv-panel button[aria-pressed=true] {outline:2px solid #d989b5}
+@media(max-width:860px){.rv-grid{grid-template-columns:1fr}}
+#ps-gallery summary {cursor:pointer}
+#ps-gallery-video {height:min(55vh,540px);max-width:100%;aspect-ratio:9/16;background:#151016}
+main:has(#physics:not([hidden])) .workspace {grid-template-columns:minmax(0,1fr)}
+main:has(#physics:not([hidden])) #activity,
+main:has(#physics:not([hidden])) header .format {display:none}
+
+/* Physics Studio workspace shares the factory shell and owns its panel scrolling. */
+#physics {
+  --bg:#17181c; --panel:#222329; --line:#383a43; --text:#f0f0f3;
+  --muted:#a8aab4; --accent:#b6afff;
+  color:var(--text); background:var(--bg); font:13px/1.4 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+  color-scheme:dark;
+}
+#physics[data-theme=light] {
+  --bg:#ececf1; --panel:#f8f8fb; --line:#c7c8d0; --text:#22232a;
+  --muted:#585c69; --accent:#574dba; color-scheme:light;
+}
+#physics:not([hidden]) {display:grid;grid-template-rows:auto auto minmax(0,1fr) minmax(180px,34%);min-width:0;height:100%}
+body:has(#physics:not([hidden])) {grid-template-columns:74px minmax(0,1fr)}
+body:has(#physics:not([hidden])) .rail {padding:16px 8px;min-height:0}
+body:has(#physics:not([hidden])) .rail nav {margin-top:28px}
+body:has(#physics:not([hidden])) .rail nav button {text-align:center;font-size:20px;padding:9px}
+body:has(#physics:not([hidden])) .rail nav button span,
+body:has(#physics:not([hidden])) .rail .brand > div,
+body:has(#physics:not([hidden])) .device,
+main:has(#physics:not([hidden])) > header {display:none}
+main:has(#physics:not([hidden])) .workspace {display:block;padding:0;max-width:none;height:100dvh}
+#physics .ps-toolbar {display:flex;align-items:center;gap:8px;padding:9px 14px;background:var(--panel);border-bottom:1px solid var(--line);overflow:auto}
+#physics h1 {font-weight:650;font-family:inherit;font-size:17px;letter-spacing:-.02em;margin:0 10px 0 0;white-space:nowrap}
+#physics h2 {font-size:13px;margin:0 0 6px}
+#physics button,#physics select,#physics input:not([type=checkbox],[type=range],[type=color],[type=file]) {
+  min-height:29px;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:4px 8px;line-height:1.2;
+}
+#physics button:hover {border-color:var(--muted)}
+#physics :focus-visible {outline:2px solid var(--accent);outline-offset:1px}
+#physics #ps-export-open {margin-left:auto;background:var(--accent);color:var(--bg);font-weight:650}
+#physics #ps-name {width:190px}
+#physics #ps-projects {max-width:155px}
+#ps-status {min-height:25px;margin:0;padding:4px 14px;color:var(--muted);border-bottom:1px solid var(--line)}
+#physics .ps-grid {grid-template-columns:minmax(165px,220px) minmax(0,1fr) minmax(210px,270px);gap:0;min-height:0}
+#physics .ps-pane {overflow:auto;align-content:start;padding:14px;background:var(--panel)}
+#physics .ps-pane label {display:grid;gap:3px}
+#physics .ps-pane details {border-top:1px solid var(--line);padding-top:8px}
+#physics .ps-stage {display:flex;flex-direction:column;align-items:center;padding:10px;min-height:0;background:var(--bg);border-inline:1px solid var(--line);overflow:auto}
+#physics .ps-stage>img,#physics .ps-stage>video {height:auto;min-height:0;flex:1 1 auto;object-fit:contain}
+#physics .ps-stage .ps-tools {flex:none;margin:8px 0 0}
+#physics .ps-bottom {display:grid;grid-template-rows:auto minmax(0,1fr);min-height:0;background:var(--panel);border-top:1px solid var(--line)}
+#physics .ps-tabs {display:flex;gap:4px;padding:6px 12px;border-bottom:1px solid var(--line);overflow:auto}
+#physics .ps-tabs button {border-color:transparent}
+#physics .ps-tabs button[aria-pressed=true] {border-color:var(--line);color:var(--accent)}
+#physics .ps-bottom-body {overflow:auto;padding:10px 14px}
+#physics .ps-music {margin:0}
+#physics [hidden] {display:none!important}
+#physics dialog {background:var(--panel);color:var(--text);border:1px solid var(--line);max-width:440px;width:90%;padding:18px}
+#physics dialog::backdrop {background:#08080bb3}
+.ps-dialog-close {float:right}
+@media(max-width:860px){
+  #physics .ps-grid {grid-template-columns:minmax(115px,1fr) minmax(0,2fr) minmax(125px,1fr)}
+  #physics .ps-stage {grid-row:auto;grid-column:auto}
+}
+body:has(#physics:not([hidden])) .rail .brand > span:not(.mark) {display:none}
+#physics .ps-toolbar button {white-space:nowrap;flex:none}
+#physics #ps-theme {width:92px;flex:none}
+#physics .ps-pane label:has(input[type=checkbox]) {display:flex;align-items:center}
+#physics input[type=checkbox] {width:auto}
+#physics .ps-pane p:empty {display:none}
+#physics input[type=color] {background:var(--bg);border-color:var(--line)}
+#physics #ps-drop {display:flex;align-items:center;gap:8px}
+#physics #ps-upload,#physics #ps-assets {width:auto}
+#physics:not([hidden]) {grid-template-rows:auto auto minmax(0,1fr) minmax(180px,var(--timeline-height,34%))}
+#physics .ps-bottom {grid-template-rows:6px auto minmax(0,1fr)}
+#physics .ps-divider {cursor:row-resize;touch-action:none;border-bottom:1px solid var(--line)}
+#physics .ps-divider:hover,#physics .ps-divider:focus-visible {background:var(--accent)}
+#physics .ps-wave-track {display:grid;grid-template-columns:112px minmax(0,1fr);background:var(--bg);border:1px solid var(--line)}
+#physics .ps-track-name {padding:9px;display:grid;align-content:center;gap:4px;border-right:1px solid var(--line)}
+#physics #ps-playback-time {font-variant-numeric:tabular-nums;color:var(--muted)}
+#ps-sections {display:flex;min-width:0;min-height:42px}
+#physics .ps-section {position:relative;flex-shrink:0;min-width:0;display:flex}
+#physics .ps-section button:first-child {width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+#physics .ps-section.spacious button:first-child {background:#393065;color:#f0eaff}
+#physics .ps-section button[aria-pressed=true] {border-color:var(--accent)}
+#physics button.ps-section-grip {position:absolute;z-index:1;right:-4px;top:0;bottom:0;width:9px;border-radius:0;padding:0;background:transparent;border:0;border-right:2px solid var(--accent);cursor:ew-resize;touch-action:none}
+#ps-section-edit {min-width:0;position:relative}
+#ps-ruler {display:flex;justify-content:space-between;min-height:22px;color:var(--muted);cursor:crosshair;touch-action:none;font-variant-numeric:tabular-nums;font-size:11px}
+#ps-ruler span {pointer-events:none;border-left:1px solid var(--line);padding-left:2px}
+#ps-section-range {position:absolute;inset-block:0;pointer-events:none;background:#a298ff35;border-inline:1px solid var(--accent)}
+.ps-crossing-track {height:20px;position:relative;margin:6px 0 0;border-bottom:1px solid var(--line)}
+.ps-crossing-track span {position:absolute;width:2px;height:8px;background:var(--muted);bottom:0}
+.ps-crossing-track span[data-kind=outward] {height:15px;background:var(--accent)}
+.ps-crossing-track span[data-kind=final] {height:20px;background:var(--text)}
+#ps-segment-wave {display:block;width:100%;background:#16151a}
+#physics #ps-section-preset {width:auto;max-width:min(100%,245px)}
+#physics #ps-section-tools {gap:5px}
+#physics #ps-wave {height:49px}
+#ps-section-scroll {min-width:0;overflow-x:auto}
+#physics #ps-timeline-zoom {width:83px;min-height:16px}
+.ps-sync-lanes {display:grid;grid-template-columns:75px minmax(0,1fr);gap:3px 8px;width:100%;align-items:center}
+.ps-sync-lane {display:flex;height:16px;min-width:0;background:var(--bg)}
+.ps-sync-lane span[data-state=spacious] {background:#7a6cb6}
+.ps-sync-lane span[data-state=muffled] {background:#535661}
+.ps-sync-lane span[data-mismatch=true] {border-bottom:3px solid #f7b78b}
+.ps-sync-lanes span {min-width:0}
+.ps-sync-lane span {flex-grow:0;flex-shrink:0}

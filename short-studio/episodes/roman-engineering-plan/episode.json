@@ -1,0 +1,39 @@
+{
+  "slug": "roman-engineering-plan",
+  "title": [
+    "How Roman",
+    "aqueducts worked"
+  ],
+  "duration": 51,
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "palette": "#c89e67",
+  "voice": "am_michael",
+  "chapters": [
+    0,
+    2
+  ],
+  "shots": [
+    {
+      "id": "survey",
+      "line": "Surveyors found a route that could descend gently toward the city.",
+      "move": "drift"
+    },
+    {
+      "id": "grade",
+      "line": "The channel drops gradually so gravity keeps the water moving.",
+      "move": "drift"
+    },
+    {
+      "id": "arch",
+      "line": "Across a valley, rows of arches carry the channel at the required height.",
+      "move": "drift"
+    },
+    {
+      "id": "delivery",
+      "line": "At the city, storage and distribution carried water to different destinations.",
+      "move": "drift"
+    }
+  ]
+}

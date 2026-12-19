@@ -1,0 +1,59 @@
+{
+  "seed": 96,
+  "rings": 2000,
+  "inner": 249,
+  "chamber": 0,
+  "chamber_restitution": 0.993,
+  "orientation": 5.943264755181343,
+  "ripple": 0.12,
+  "pitch": 0.6100314427298084,
+  "stroke": 0.28,
+  "pellet": 3.5,
+  "spin": 1.0910101925608604,
+  "gap": 0.8957278089648686,
+  "twist": 0.007133921118629535,
+  "spring": 0,
+  "feed_response": 70,
+  "feed_limit": 348.08816057040764,
+  "restitution": 0.98,
+  "gravity": 808.3296761940056,
+  "drag": 0,
+  "air_drag": 0.00022,
+  "step_hz": 960,
+  "balls": [
+    [
+      -72,
+      -34,
+      635,
+      -725
+    ]
+  ],
+  "arc_color": [
+    252,
+    40,
+    124
+  ],
+  "pellet_colors": [
+    [
+      255,
+      118,
+      208
+    ],
+    [
+      103,
+      255,
+      234
+    ]
+  ],
+  "field_radius": 230,
+  "field_stiffness": 0,
+  "edge_jitter": 0.029,
+  "width_jitter": 0.029,
+  "clutch": true,
+  "generation": {
+    "duration": 77,
+    "post_escape": 2.6,
+    "music_offset": 0,
+    "target_escape": 58.167
+  }
+}

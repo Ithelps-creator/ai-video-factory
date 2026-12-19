@@ -1,0 +1,84 @@
+{
+  "shots": {
+    "takeoff": {
+      "effect": "aviation-takeoff",
+      "background": "procedural",
+      "blendMs": 140,
+      "lighting": {
+        "accent": "#f4b77a"
+      }
+    },
+    "flow": {
+      "effect": "aviation-flow",
+      "background": "procedural",
+      "blendMs": 140,
+      "lighting": {
+        "accent": "#f4b77a"
+      }
+    },
+    "pressure": {
+      "effect": "aviation-pressure",
+      "background": "procedural",
+      "blendMs": 100,
+      "lighting": {
+        "accent": "#f4b77a"
+      }
+    },
+    "force": {
+      "effect": "aviation-force",
+      "background": "procedural",
+      "blendMs": 100,
+      "lighting": {
+        "accent": "#f4b77a"
+      }
+    },
+    "myth": {
+      "effect": "aviation-myth",
+      "background": "procedural",
+      "blendMs": 100,
+      "lighting": {
+        "accent": "#f4b77a"
+      }
+    },
+    "downwash": {
+      "effect": "aviation-downwash",
+      "background": "procedural",
+      "blendMs": 100,
+      "lighting": {
+        "accent": "#f4b77a"
+      }
+    },
+    "unify": {
+      "effect": "aviation-unify",
+      "background": "procedural",
+      "blendMs": 100,
+      "lighting": {
+        "accent": "#f4b77a"
+      }
+    },
+    "angle": {
+      "effect": "aviation-angle",
+      "background": "procedural",
+      "blendMs": 100,
+      "lighting": {
+        "accent": "#f4b77a"
+      }
+    },
+    "stall": {
+      "effect": "aviation-stall",
+      "background": "procedural",
+      "blendMs": 100,
+      "lighting": {
+        "accent": "#f4b77a"
+      }
+    },
+    "climb": {
+      "effect": "aviation-climb",
+      "background": "procedural",
+      "blendMs": 140,
+      "lighting": {
+        "accent": "#f4b77a"
+      }
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "version": 2,
+  "name": "Articulated fin and body",
+  "duration": 3,
+  "background": {
+    "kind": "linear",
+    "from": [
+      0,
+      0
+    ],
+    "to": [
+      540,
+      960
+    ],
+    "stops": [
+      {
+        "offset": 0,
+        "color": "#182c47"
+      },
+      {
+        "offset": 1,
+        "color": "#040813"
+      }
+    ]
+  },
+  "subjects": [
+    "swimmer"
+  ],
+  "nodes": [
+    {
+      "id": "swimmer",
+      "kind": "g",
+      "at": [
+        190,
+        465
+      ],
+      "keys": {
+        "x": [
+          [
+            0,
+            185
+          ],
+          [
+            1,
+            360,
+            1
+          ]
+        ],
+        "y": [
+          [
+            0,
+            470
+          ],
+          [
+            0.5,
+            410,
+            1
+          ],
+          [
+            1,
+            450,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "body",
+      "kind": "e",
+      "geom": [
+        107,
+        46
+      ],
+      "color": "#45bcbc",
+      "at": [
+        0,
+        0
+      ],
+      "parent": "swimmer",
+      "edge": "#aef3e1",
+      "sw": 2
+    },
+    {
+      "id": "inset",
+      "kind": "e",
+      "geom": [
+        68,
+        13
+      ],
+      "color": "#27989e",
+      "at": [
+        -10,
+        8
+      ],
+      "parent": "swimmer"
+    },
+    {
+      "id": "fin",
+      "kind": "g",
+      "at": [
+        -82,
+        0
+      ],
+      "parent": "swimmer",
+      "keys": {
+        "a": [
+          [
+            0,
+            -27
+          ],
+          [
+            0.25,
+            32,
+            1
+          ],
+          [
+            0.5,
+            -24,
+            1
+          ],
+          [
+            0.75,
+            30,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tail",
+      "kind": "p",
+      "geom": [
+        0,
+        0,
+        -74,
+        -47,
+        -52,
+        0,
+        -74,
+        46
+      ],
+      "color": "#fac46e",
+      "at": [
+        0,
+        0
+      ],
+      "parent": "fin"
+    },
+    {
+      "id": "eye",
+      "kind": "e",
+      "geom": [
+        11,
+        10
+      ],
+      "color": "#effae7",
+      "at": [
+        57,
+        -12
+      ],
+      "parent": "swimmer"
+    },
+    {
+      "id": "pupil",
+      "kind": "e",
+      "geom": [
+        5,
+        5
+      ],
+      "color": "#071622",
+      "at": [
+        60,
+        -12
+      ],
+      "parent": "swimmer"
+    }
+  ]
+}

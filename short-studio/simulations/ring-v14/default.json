@@ -1,0 +1,79 @@
+{
+  "seed": 277,
+  "rings": 2000,
+  "inner": 249,
+  "chamber": 0,
+  "chamber_restitution": 0.993,
+  "orientation": 1.7822099758169976,
+  "width_jitter": 0.029,
+  "edge_jitter": 0.13451638825557471,
+  "ripple": 0.22922041380541436,
+  "pitch": 1.8316498043835807,
+  "stroke": 0.8953006934198998,
+  "pellet": 3.5,
+  "spin": 0.6805260284558452,
+  "gap": 0.7851556343861169,
+  "gap_distribution": "bands",
+  "band_rings": 39,
+  "band_offset": 0.5085571364790403,
+  "band_jitter": 0.14,
+  "band_spin_delta": -0.014714348712628025,
+  "background_color": [
+    9,
+    3,
+    6
+  ],
+  "spring": 0,
+  "feed_response": 18.206411115886954,
+  "feed_limit": 597.8654074465202,
+  "restitution": 0.9978372971838644,
+  "gravity": 1682.4850555505298,
+  "drag": 0,
+  "clutch": true,
+  "outward_only": true,
+  "field_radius": 230,
+  "field_stiffness": 0,
+  "guide_visible": true,
+  "glow": 1.0,
+  "audio_gain": 4.3,
+  "air_drag": 6.893933934079899e-05,
+  "step_hz": 960,
+  "balls": [
+    [
+      -72,
+      -34,
+      -968.0997712629795,
+      -1634.4968947963307
+    ]
+  ],
+  "arc_color": [
+    252,
+    39,
+    109
+  ],
+  "pellet_colors": [
+    [
+      255,
+      118,
+      208
+    ],
+    [
+      103,
+      255,
+      234
+    ]
+  ],
+  "generation": {
+    "duration": 85,
+    "post_escape": 3.6,
+    "music_offset": 0,
+    "target_escape": 58.167
+  },
+  "audio": {
+    "cutoff_hz": 390,
+    "trapped_width": 0.28,
+    "trapped_gain": 0.68,
+    "reveal_seconds": 0.32,
+    "reverb_intensity": 1
+  }
+}

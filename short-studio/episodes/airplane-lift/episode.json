@@ -1,0 +1,132 @@
+{
+  "slug": "airplane-lift",
+  "title": [
+    "What lifts",
+    "a jet?"
+  ],
+  "duration": 59,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "palette": "#f4b77a",
+  "voice": "am_michael",
+  "shots": [
+    {
+      "id": "takeoff",
+      "line": "A jet weighs tons. What actually lifts it?",
+      "emphasis": [
+        "lifts"
+      ],
+      "move": "drift"
+    },
+    {
+      "id": "flow",
+      "line": "The engines build speed. The wing does something different.",
+      "emphasis": [
+        "speed",
+        "wing"
+      ],
+      "move": "drift"
+    },
+    {
+      "id": "pressure",
+      "line": "Air moves around both sides of the wing, creating a pressure pattern.",
+      "emphasis": [
+        "pressure"
+      ],
+      "move": "drift"
+    },
+    {
+      "id": "force",
+      "line": "On a lifting wing, pressure is usually lower above than below. Add those pushes up, and the net force has an upward component.",
+      "emphasis": [
+        "lower",
+        "upward"
+      ],
+      "move": "drift"
+    },
+    {
+      "id": "myth",
+      "line": "Here's the myth: air that splits at the nose of the wing has to meet at the back. It doesn't.",
+      "emphasis": [
+        "myth",
+        "doesn't"
+      ],
+      "move": "drift"
+    },
+    {
+      "id": "downwash",
+      "line": "Look behind the wing. The airflow has been turned downward. The air pushes back on the wing.",
+      "emphasis": [
+        "downward",
+        "back"
+      ],
+      "move": "drift"
+    },
+    {
+      "id": "unify",
+      "line": "That's one interaction. Pressure explains the force on the wing. Downwash shows what happened to the air.",
+      "emphasis": [
+        "one interaction",
+        "downwash"
+      ],
+      "move": "drift"
+    },
+    {
+      "id": "angle",
+      "line": "Now tilt the wing relative to the incoming air. That angle is the angle of attack.",
+      "emphasis": [
+        "angle of attack"
+      ],
+      "move": "drift"
+    },
+    {
+      "id": "stall",
+      "line": "More angle usually adds lift, until the flow separates enough for the wing to stall.",
+      "emphasis": [
+        "separates",
+        "stall"
+      ],
+      "move": "drift"
+    },
+    {
+      "id": "climb",
+      "line": "So when a jet rises, watch what the wing leaves behind: air moving down.",
+      "emphasis": [
+        "air moving down"
+      ],
+      "move": "drift"
+    }
+  ],
+  "chapters": [
+    0,
+    2,
+    4,
+    6,
+    8
+  ],
+  "soundCues": [
+    {
+      "shot": 0,
+      "type": "impact"
+    },
+    {
+      "shot": 2,
+      "type": "sweep"
+    },
+    {
+      "shot": 6,
+      "type": "hush"
+    },
+    {
+      "shot": 9,
+      "type": "sweep"
+    }
+  ],
+  "sources": [
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/bernoulli-and-newton/",
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/aerodynamic-forces/",
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/downwash-effects-on-lift/",
+    "https://www.nasa.gov/wp-content/uploads/2024/01/edc-02-let-it-glide-facilitation-guide-glenn-edc-508.pdf"
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "shots": {
+    "plunge": {
+      "plate": "plunge.mp4",
+      "plateCamera": {
+        "scale": 0.88,
+        "y": -0.047,
+        "inclination": 0.15,
+        "roll": -0.11,
+        "orbit": 0.28,
+        "emission": 0.87
+      },
+      "effect": "flight",
+      "matterSpeed": 1.15,
+      "camera": {
+        "zoom": 1.07
+      },
+      "lighting": {
+        "accent": "#ffb16a"
+      },
+      "blendMs": 130
+    },
+    "witness": {
+      "effect": "transmission",
+      "placement": [
+        0.58,
+        0.49
+      ],
+      "blendMs": 100
+    },
+    "watch": {
+      "effect": "clock",
+      "placement": [
+        0.68,
+        0.61
+      ],
+      "scale": 0.56,
+      "labels": [
+        "YOUR WATCH",
+        "LOCAL TIME"
+      ],
+      "blendMs": 100
+    },
+    "bent-sky": {
+      "plate": "sky.mp4",
+      "plateCamera": {
+        "scale": 1.02,
+        "x": -0.04,
+        "y": -0.022,
+        "inclination": 0.38,
+        "roll": 0.29,
+        "rollSweep": -0.17,
+        "inclinationSweep": 0.075,
+        "stars": 3.5,
+        "emission": 0.43,
+        "tint": [
+          0.85,
+          1,
+          1.56
+        ],
+        "orbit": 0.58
+      },
+      "effect": "lensing",
+      "matterSpeed": 0.9,
+      "blendMs": 220
+    },
+    "disk": {
+      "plate": "disk.mp4",
+      "plateCamera": {
+        "scale": 0.78,
+        "x": 0.025,
+        "y": -0.029,
+        "inclination": 0.083,
+        "inclinationSweep": 0.047,
+        "roll": -0.28,
+        "rollSweep": 0.08,
+        "emission": 1.3,
+        "tint": [
+          1,
+          0.88,
+          0.74
+        ],
+        "orbit": 0.31
+      },
+      "effect": "accretion",
+      "matterSpeed": 1.2,
+      "blendMs": 190
+    },
+    "tidal": {
+      "effect": "tidal",
+      "placement": [
+        0.51,
+        0.47
+      ],
+      "labels": [
+        "WEAKER PULL",
+        "STRONGER PULL"
+      ],
+      "blendMs": 170
+    },
+    "stretch": {
+      "effect": "stretch",
+      "placement": [
+        0.5,
+        0.47
+      ],
+      "blendMs": 150
+    },
+    "spaghetti": {
+      "effect": "stretch",
+      "placement": [
+        0.5,
+        0.46
+      ],
+      "strength": 1.5,
+      "blendMs": 90
+    },
+    "stellar": {
+      "plate": "stellar.mp4",
+      "plateCamera": {
+        "scale": 1.1,
+        "x": 0.021,
+        "y": -0.028,
+        "inclination": 0.23,
+        "inclinationSweep": -0.05,
+        "roll": 0.43,
+        "rollSweep": -0.17,
+        "emission": 0.78,
+        "tint": [
+          1,
+          0.73,
+          0.63
+        ],
+        "orbit": 0.44
+      },
+      "effect": "inflow",
+      "matterSpeed": 1.4,
+      "blendMs": 180
+    },
+    "giant": {
+      "plate": "giant.mp4",
+      "plateCamera": {
+        "scale": 0.81,
+        "y": -0.04,
+        "inclination": 0.24,
+        "inclinationSweep": 0.13,
+        "roll": -0.41,
+        "rollSweep": 0.14,
+        "stars": 1.6,
+        "emission": 0.86,
+        "tint": [
+          1,
+          1.12,
+          1.34
+        ],
+        "orbit": 0.35
+      },
+      "effect": "curvature",
+      "matterSpeed": 0.65,
+      "blendMs": 220
+    },
+    "horizon": {
+      "effect": "horizon",
+      "placement": [
+        0.48,
+        0.46
+      ],
+      "labels": [
+        "EVENT HORIZON",
+        "ILLUSTRATIVE CROSS SECTION"
+      ],
+      "blendMs": 175
+    },
+    "no-return": {
+      "effect": "light-cone",
+      "placement": [
+        0.5,
+        0.45
+      ],
+      "labels": [
+        "INWARD LIGHT",
+        "OUTWARD-DIRECTED LIGHT"
+      ],
+      "blendMs": 160
+    },
+    "signal": {
+      "effect": "receiver",
+      "placement": [
+        0.51,
+        0.36
+      ],
+      "blendMs": 120
+    },
+    "redshift": {
+      "effect": "redshift",
+      "placement": [
+        0.5,
+        0.5
+      ],
+      "labels": [
+        "LOWER FREQUENCY",
+        "FADING SIGNAL"
+      ],
+      "blendMs": 160
+    },
+    "clock": {
+      "effect": "comparison",
+      "placement": [
+        0.5,
+        0.56
+      ],
+      "labels": [
+        "ONBOARD WATCH",
+        "RECEIVED SIGNAL"
+      ],
+      "blendMs": 190
+    },
+    "inward": {
+      "effect": "light-cone",
+      "placement": [
+        0.5,
+        0.43
+      ],
+      "labels": [
+        "INWARD LIGHT",
+        "OUTWARD-DIRECTED LIGHT"
+      ],
+      "blendMs": 180
+    },
+    "singularity": {
+      "effect": "converge",
+      "placement": [
+        0.51,
+        0.43
+      ],
+      "labels": [
+        "CLASSICAL PREDICTION"
+      ],
+      "blendMs": 210
+    },
+    "unknown": {
+      "effect": "recede",
+      "placement": [
+        0.5,
+        0.48
+      ],
+      "strength": 0.65,
+      "blendMs": 240
+    }
+  }
+}

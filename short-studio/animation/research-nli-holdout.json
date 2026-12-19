@@ -1,0 +1,285 @@
+[
+  {
+    "name": "archived-monocot",
+    "source": {
+      "id": 2,
+      "title": "Reproductive phasiRNAs in monocots: Emerging regulators of anther development and male fertility.",
+      "url": "https://europepmc.org/article/MED/42962537",
+      "text": "Perturbations of phasiRNA cause male sterility, underscoring the role of reproductive phasiRNAs in male fertility.",
+      "provider": "europe-pmc",
+      "question": "What biological mechanisms sustain male human fertility?",
+      "scope": "established",
+      "support": [
+        {
+          "question": "What biological mechanisms sustain male human fertility?",
+          "quote": "Perturbations of phasiRNA cause male sterility, underscoring the role of reproductive phasiRNAs in male fertility."
+        }
+      ]
+    },
+    "claim": "Human male fertility depends on phasiRNAs.",
+    "concept": {
+      "question": "What biological mechanisms sustain male human fertility?"
+    },
+    "expected": false
+  },
+  {
+    "name": "archived-labor",
+    "source": {
+      "id": 3,
+      "title": "Determinants of male labor mobility",
+      "url": "https://doi.org/10.2307/2060638",
+      "text": "Abstract This study is concerned with male labor mobility in 84 urban labor markets.",
+      "provider": "crossref",
+      "question": "What systems depend on male human labor?",
+      "scope": "established",
+      "support": [
+        {
+          "question": "What systems depend on male human labor?",
+          "quote": "Abstract This study is concerned with male labor mobility in 84 urban labor markets."
+        }
+      ]
+    },
+    "claim": "Farming relies predominantly on male labor.",
+    "concept": {
+      "question": "Which sectors depend on male human labor?"
+    },
+    "expected": false
+  },
+  {
+    "name": "archived-nasa-animation",
+    "source": {
+      "title": "NASA SVS | Earth Rotation from Galileo Imagery: 3600 x Real-Time…",
+      "text": "This animation is one in a series created to show an accurate representation of the Earth's rotation at different temporal resolutions.",
+      "url": "https://svs.gsfc.nasa.gov/1376",
+      "provider": "web"
+    },
+    "claim": "Earth rotation drives ocean circulation.",
+    "concept": {
+      "question": "How does rotation affect circulation?"
+    },
+    "expected": false
+  },
+  {
+    "name": "archived-soil",
+    "source": {
+      "title": "A Theoretical Model of Soil Freezing Characteristic Curve Considering the Freezing of Adsorbed Water and Capillary Water",
+      "text": "Abstract The soil freezing characteristic curve (SFCC) represents the constitutive relationship between sub‐zero temperature and unfrozen water content in soil.",
+      "url": "https://doi.org/10.1029/2023wr034662",
+      "provider": "crossref"
+    },
+    "claim": "Surface ice insulates aquatic ecosystems.",
+    "concept": {
+      "question": "How are aquatic ecosystems affected by freezing?"
+    },
+    "expected": false
+  },
+  {
+    "name": "archived-ice-spike",
+    "source": {
+      "title": "Ice spike",
+      "text": "More freezing below pushes more water up, the edge freezes, and so on. If the rate of extrusion of water is the same as the rate of freezing The process begins when surface water nucleates around irregularities where it meets the container wall.",
+      "url": "https://en.wikipedia.org/wiki/Ice_spike",
+      "provider": "wikipedia"
+    },
+    "claim": "Lakes normally freeze from the bottom upward.",
+    "concept": {
+      "question": "How do lakes normally freeze?"
+    },
+    "expected": false
+  },
+  {
+    "name": "historical-paraphrase",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "The 1969 lunar landing was the first crewed landing on the Moon."
+    },
+    "claim": "Humans first landed on the Moon in 1969.",
+    "concept": {
+      "question": "When did the first crewed lunar landing occur?"
+    },
+    "expected": true
+  },
+  {
+    "name": "historic-date",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "The 1969 lunar landing was the first crewed landing on the Moon."
+    },
+    "claim": "Humans first landed on the Moon in 1972.",
+    "concept": {
+      "question": "When did the first crewed lunar landing occur?"
+    },
+    "expected": false
+  },
+  {
+    "name": "engineering-paraphrase",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "Corrosion of steel can be slowed by a barrier coating that limits contact with water."
+    },
+    "claim": "A barrier coating can slow steel corrosion by limiting its contact with water.",
+    "concept": {
+      "question": "How do coatings protect steel?"
+    },
+    "expected": true
+  },
+  {
+    "name": "physical-condition",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "A pendulum has a nearly constant period only when its oscillation amplitude is small."
+    },
+    "claim": "A pendulum always has a constant period.",
+    "concept": {
+      "question": "Under what condition is the period nearly constant?"
+    },
+    "expected": false
+  },
+  {
+    "name": "reversed-causality",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "When demand rises at fixed supply, the market price tends to rise."
+    },
+    "claim": "Higher market prices cause demand to rise at fixed supply.",
+    "concept": {
+      "question": "How does a shift in demand change price?"
+    },
+    "expected": false
+  },
+  {
+    "name": "geography",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "In 2020, women were 48 percent of workers in Canada."
+    },
+    "claim": "In 2020, 48 percent of workers worldwide were women.",
+    "concept": {
+      "question": "What is the global proportion of women among workers?"
+    },
+    "expected": false
+  },
+  {
+    "name": "denominator",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "In 2020, women in education were 35 percent of all women employed in Region A."
+    },
+    "claim": "In 2020, women were 35 percent of all education workers in Region A.",
+    "concept": {
+      "question": "What share of education workers in Region A were women?"
+    },
+    "expected": false
+  },
+  {
+    "name": "unit",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "The nominal test instrument was set to 20 degrees Celsius."
+    },
+    "claim": "The instrument setting was 20 degrees Fahrenheit.",
+    "concept": {
+      "question": "What was the test instrument setting?"
+    },
+    "expected": false
+  },
+  {
+    "name": "negation",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "The study found that the coating did not prevent cracking."
+    },
+    "claim": "The study found that the coating prevented cracking.",
+    "concept": {
+      "question": "Did the coating prevent cracking?"
+    },
+    "expected": false
+  },
+  {
+    "name": "compound",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "Steel expands when heated."
+    },
+    "claim": "Steel expands when heated; copper contracts when heated.",
+    "concept": {
+      "question": "How does steel respond to heat?"
+    },
+    "expected": false
+  },
+  {
+    "name": "signed-value",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "The laboratory held the sample at −10 degrees Celsius."
+    },
+    "claim": "The sample was kept at 10 degrees Celsius.",
+    "concept": {
+      "question": "What was the laboratory storage temperature?"
+    },
+    "expected": false
+  },
+  {
+    "name": "earth-paraphrase",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "Glaciers erode rock by dragging embedded debris over their beds."
+    },
+    "claim": "Debris carried by glaciers can wear away underlying rock.",
+    "concept": {
+      "question": "How do glaciers erode bedrock?"
+    },
+    "expected": true
+  },
+  {
+    "name": "biology-paraphrase",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "Blood leaving the right ventricle is pumped to the lungs through the pulmonary artery."
+    },
+    "claim": "The right ventricle sends blood toward the lungs through the pulmonary artery.",
+    "concept": {
+      "question": "Where does blood travel from the right ventricle?"
+    },
+    "expected": true
+  },
+  {
+    "name": "economics-paraphrase",
+    "source": {
+      "title": "Constructed evidence fixture",
+      "url": "https://fixture.example.edu/test",
+      "text": "With a progressive tax, the marginal tax rate increases as taxable income rises."
+    },
+    "claim": "A progressive tax applies higher marginal rates at higher taxable incomes.",
+    "concept": {
+      "question": "How do marginal rates change under progressive taxation?"
+    },
+    "expected": true
+  },
+  {
+    "name": "long-pair-no-truncation",
+    "source": {
+      "title": "Constructed long evidence fixture",
+      "url": "https://fixture.example.edu/long",
+      "text": "Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. Copper conducts electricity. The coating did not stop corrosion."
+    },
+    "concept": {
+      "question": "Did the coating prevent corrosion?"
+    },
+    "claim": "The coating was shown to prevent corrosion.",
+    "expected": false
+  }
+]

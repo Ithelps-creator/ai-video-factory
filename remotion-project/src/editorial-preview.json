@@ -1,0 +1,1388 @@
+{
+  "slug": "fall-into-a-black-hole",
+  "title": [
+    "Fall into",
+    "a black hole?"
+  ],
+  "duration": 52.166666666666664,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voice": "am_michael",
+  "palette": "#ffb56b",
+  "visualStyle": "cinematic science documentary film still, portrait composition, realistic photography, charcoal black shadows, subdued copper amber light, subtle film texture, no text or logos",
+  "shots": [
+    {
+      "id": "plunge",
+      "line": "You fall into a black hole.",
+      "prompt": "Cinematic wide astronomical still, a perfectly black circular black hole silhouette with a thin copper orange ring around the black center, centered at middle of frame, bare dark space and a few stars around the ring, realistic astrophotography, strong contrast, photographic",
+      "seed": 429,
+      "move": "rush",
+      "emphasis": [
+        "black hole"
+      ],
+      "startMs": 0,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 78,
+          "endMs": 165,
+          "emphasis": false
+        },
+        {
+          "text": "fall",
+          "startMs": 230,
+          "endMs": 448,
+          "emphasis": false
+        },
+        {
+          "text": "into",
+          "startMs": 470,
+          "endMs": 665,
+          "emphasis": false
+        },
+        {
+          "text": "a",
+          "startMs": 687,
+          "endMs": 709,
+          "emphasis": false
+        },
+        {
+          "text": "black",
+          "startMs": 752,
+          "endMs": 1035,
+          "emphasis": true
+        },
+        {
+          "text": "hole.",
+          "startMs": 1078,
+          "endMs": 1752,
+          "emphasis": true
+        }
+      ],
+      "endMs": 1744,
+      "foreground": "astronaut.png",
+      "animation": {
+        "plate": "plunge.mp4",
+        "plateCamera": {
+          "scale": 0.88,
+          "y": -0.047,
+          "inclination": 0.15,
+          "roll": -0.11,
+          "orbit": 0.28,
+          "emission": 0.87
+        },
+        "effect": "flight",
+        "matterSpeed": 1.15,
+        "camera": {
+          "zoom": 1.07
+        },
+        "lighting": {
+          "accent": "#ffb16a"
+        },
+        "blendMs": 130
+      }
+    },
+    {
+      "id": "witness",
+      "line": "Your friend never sees you cross.",
+      "prompt": "Inside dark orbital spacecraft control room, a silhouetted astronaut in left foreground looks through a round window at a pitch black space with tiny orange ring in the distance, spaceship interior fills foreground, clean engineering surfaces, only one person",
+      "seed": 856,
+      "move": "pull",
+      "emphasis": [
+        "never"
+      ],
+      "startMs": 1744,
+      "words": [
+        {
+          "text": "Your",
+          "startMs": 1818,
+          "endMs": 1948,
+          "emphasis": false
+        },
+        {
+          "text": "friend",
+          "startMs": 2013,
+          "endMs": 2209,
+          "emphasis": false
+        },
+        {
+          "text": "never",
+          "startMs": 2252,
+          "endMs": 2448,
+          "emphasis": true
+        },
+        {
+          "text": "sees",
+          "startMs": 2535,
+          "endMs": 2752,
+          "emphasis": false
+        },
+        {
+          "text": "you",
+          "startMs": 2796,
+          "endMs": 2861,
+          "emphasis": false
+        },
+        {
+          "text": "cross.",
+          "startMs": 2926,
+          "endMs": 3644,
+          "emphasis": false
+        }
+      ],
+      "endMs": 3613,
+      "animation": {
+        "effect": "transmission",
+        "placement": [
+          0.58,
+          0.49
+        ],
+        "blendMs": 100
+      }
+    },
+    {
+      "id": "watch",
+      "line": "But your own watch keeps ticking.",
+      "prompt": "Macro documentary photo of a simple round analog wristwatch secured over a white astronaut glove, amber edge lighting, shallow depth of field, cropped centered timepiece, black outer space beyond",
+      "seed": 6077,
+      "move": "drift",
+      "emphasis": [
+        "watch"
+      ],
+      "startMs": 3613,
+      "words": [
+        {
+          "text": "But",
+          "startMs": 3687,
+          "endMs": 3774,
+          "emphasis": false
+        },
+        {
+          "text": "your",
+          "startMs": 3818,
+          "endMs": 3927,
+          "emphasis": false
+        },
+        {
+          "text": "own",
+          "startMs": 3970,
+          "endMs": 4166,
+          "emphasis": false
+        },
+        {
+          "text": "watch",
+          "startMs": 4231,
+          "endMs": 4535,
+          "emphasis": true
+        },
+        {
+          "text": "keeps",
+          "startMs": 4579,
+          "endMs": 4818,
+          "emphasis": false
+        },
+        {
+          "text": "ticking.",
+          "startMs": 4883,
+          "endMs": 5753,
+          "emphasis": false
+        }
+      ],
+      "endMs": 5853,
+      "animation": {
+        "effect": "clock",
+        "placement": [
+          0.68,
+          0.61
+        ],
+        "scale": 0.56,
+        "labels": [
+          "YOUR WATCH",
+          "LOCAL TIME"
+        ],
+        "blendMs": 100
+      }
+    },
+    {
+      "id": "bent-sky",
+      "line": "First, gravity bends the sky around you.",
+      "prompt": "Astrophotography of gravitational lensing, sparse pinpoint stars appear stretched into concentric warped thin pale arcs over a completely black round center, black hole and warped stars only, subtle copper glints on blue black night sky, no planets, no astronauts",
+      "seed": 2115,
+      "move": "orbit",
+      "emphasis": [
+        "gravity",
+        "bends"
+      ],
+      "startMs": 5853,
+      "words": [
+        {
+          "text": "First,",
+          "startMs": 5927,
+          "endMs": 6296,
+          "emphasis": false
+        },
+        {
+          "text": "gravity",
+          "startMs": 6362,
+          "endMs": 6775,
+          "emphasis": true
+        },
+        {
+          "text": "bends",
+          "startMs": 6840,
+          "endMs": 7123,
+          "emphasis": true
+        },
+        {
+          "text": "the",
+          "startMs": 7144,
+          "endMs": 7188,
+          "emphasis": false
+        },
+        {
+          "text": "sky",
+          "startMs": 7253,
+          "endMs": 7579,
+          "emphasis": false
+        },
+        {
+          "text": "around",
+          "startMs": 7623,
+          "endMs": 7949,
+          "emphasis": false
+        },
+        {
+          "text": "you.",
+          "startMs": 7992,
+          "endMs": 8601,
+          "emphasis": false
+        }
+      ],
+      "endMs": 8614,
+      "animation": {
+        "plate": "sky.mp4",
+        "plateCamera": {
+          "scale": 1.02,
+          "x": -0.04,
+          "y": -0.022,
+          "inclination": 0.38,
+          "roll": 0.29,
+          "rollSweep": -0.17,
+          "inclinationSweep": 0.075,
+          "stars": 3.5,
+          "emission": 0.43,
+          "tint": [
+            0.85,
+            1,
+            1.56
+          ],
+          "orbit": 0.58
+        },
+        "effect": "lensing",
+        "matterSpeed": 0.9,
+        "blendMs": 220
+      }
+    },
+    {
+      "id": "disk",
+      "line": "Light from the disk's far side arches into view.",
+      "prompt": "Astrophysical visualization of a black hole like Interstellar, round black event horizon in the middle, glowing thin white-gold disk crossing horizontally, gravitational lensing bends light in a bright arc over and under the black sphere, sparse stars, black space, cinematic",
+      "seed": 311,
+      "move": "drift",
+      "emphasis": [
+        "far side",
+        "arches"
+      ],
+      "startMs": 8614,
+      "words": [
+        {
+          "text": "Light",
+          "startMs": 8688,
+          "endMs": 8905,
+          "emphasis": false
+        },
+        {
+          "text": "from",
+          "startMs": 8949,
+          "endMs": 9079,
+          "emphasis": false
+        },
+        {
+          "text": "the",
+          "startMs": 9079,
+          "endMs": 9166,
+          "emphasis": false
+        },
+        {
+          "text": "disk's",
+          "startMs": 9231,
+          "endMs": 9558,
+          "emphasis": false
+        },
+        {
+          "text": "far",
+          "startMs": 9645,
+          "endMs": 9905,
+          "emphasis": true
+        },
+        {
+          "text": "side",
+          "startMs": 10014,
+          "endMs": 10406,
+          "emphasis": true
+        },
+        {
+          "text": "arches",
+          "startMs": 10493,
+          "endMs": 10862,
+          "emphasis": true
+        },
+        {
+          "text": "into",
+          "startMs": 10884,
+          "endMs": 11058,
+          "emphasis": false
+        },
+        {
+          "text": "view.",
+          "startMs": 11123,
+          "endMs": 11862,
+          "emphasis": false
+        }
+      ],
+      "endMs": 11854,
+      "rawPrompt": true,
+      "animation": {
+        "plate": "disk.mp4",
+        "plateCamera": {
+          "scale": 0.78,
+          "x": 0.025,
+          "y": -0.029,
+          "inclination": 0.083,
+          "inclinationSweep": 0.047,
+          "roll": -0.28,
+          "rollSweep": 0.08,
+          "emission": 1.3,
+          "tint": [
+            1,
+            0.88,
+            0.74
+          ],
+          "orbit": 0.31
+        },
+        "effect": "accretion",
+        "matterSpeed": 1.2,
+        "blendMs": 190
+      }
+    },
+    {
+      "id": "tidal",
+      "line": "Then gravity pulls harder on your feet than your head.",
+      "prompt": "Full body view of a lone white-suited astronaut floating feet down in outer space, seen from behind and above, boots toward amber light from remote black hole, centered vertical silhouette, natural anatomy",
+      "seed": 9537,
+      "move": "push",
+      "emphasis": [
+        "feet",
+        "head"
+      ],
+      "startMs": 11854,
+      "words": [
+        {
+          "text": "Then",
+          "startMs": 11927,
+          "endMs": 12080,
+          "emphasis": false
+        },
+        {
+          "text": "gravity",
+          "startMs": 12145,
+          "endMs": 12580,
+          "emphasis": false
+        },
+        {
+          "text": "pulls",
+          "startMs": 12645,
+          "endMs": 12906,
+          "emphasis": false
+        },
+        {
+          "text": "harder",
+          "startMs": 12971,
+          "endMs": 13254,
+          "emphasis": false
+        },
+        {
+          "text": "on",
+          "startMs": 13254,
+          "endMs": 13362,
+          "emphasis": false
+        },
+        {
+          "text": "your",
+          "startMs": 13384,
+          "endMs": 13471,
+          "emphasis": false
+        },
+        {
+          "text": "feet",
+          "startMs": 13558,
+          "endMs": 13775,
+          "emphasis": true
+        },
+        {
+          "text": "than",
+          "startMs": 13819,
+          "endMs": 13906,
+          "emphasis": false
+        },
+        {
+          "text": "your",
+          "startMs": 13949,
+          "endMs": 14058,
+          "emphasis": false
+        },
+        {
+          "text": "head.",
+          "startMs": 14102,
+          "endMs": 14906,
+          "emphasis": true
+        }
+      ],
+      "endMs": 15006,
+      "animation": {
+        "effect": "tidal",
+        "placement": [
+          0.51,
+          0.47
+        ],
+        "labels": [
+          "WEAKER PULL",
+          "STRONGER PULL"
+        ],
+        "blendMs": 170
+      }
+    },
+    {
+      "id": "stretch",
+      "line": "You stretch lengthwise and squeeze sideways.",
+      "prompt": "Vertical narrow filaments of amber light drawn out into long fine strands, thin vertically stretched stream of glowing gas against black space, abstract visualization of a tidal stretching force, no human body",
+      "seed": 1198,
+      "move": "rush",
+      "emphasis": [
+        "lengthwise",
+        "sideways"
+      ],
+      "startMs": 15006,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 15080,
+          "endMs": 15167,
+          "emphasis": false
+        },
+        {
+          "text": "stretch",
+          "startMs": 15210,
+          "endMs": 15493,
+          "emphasis": false
+        },
+        {
+          "text": "lengthwise",
+          "startMs": 15558,
+          "endMs": 16211,
+          "emphasis": true
+        },
+        {
+          "text": "and",
+          "startMs": 16254,
+          "endMs": 16319,
+          "emphasis": false
+        },
+        {
+          "text": "squeeze",
+          "startMs": 16384,
+          "endMs": 16732,
+          "emphasis": false
+        },
+        {
+          "text": "sideways.",
+          "startMs": 16798,
+          "endMs": 17754,
+          "emphasis": true
+        }
+      ],
+      "endMs": 17746,
+      "animation": {
+        "effect": "stretch",
+        "placement": [
+          0.5,
+          0.47
+        ],
+        "blendMs": 150
+      }
+    },
+    {
+      "id": "spaghetti",
+      "line": "That's spaghettification.",
+      "prompt": "Closeup of tapered parallel golden plasma filaments stretching and streaming into black space, sharp longitudinal light fibers, subtle arcs, low-key photography, no human body",
+      "seed": 1259,
+      "move": "drift",
+      "emphasis": [
+        "spaghettification"
+      ],
+      "startMs": 17746,
+      "words": [
+        {
+          "text": "That's",
+          "startMs": 17819,
+          "endMs": 17993,
+          "emphasis": false
+        },
+        {
+          "text": "spaghettification.",
+          "startMs": 18037,
+          "endMs": 19363,
+          "emphasis": true
+        }
+      ],
+      "endMs": 19407,
+      "animation": {
+        "effect": "stretch",
+        "placement": [
+          0.5,
+          0.46
+        ],
+        "strength": 1.5,
+        "blendMs": 90
+      }
+    },
+    {
+      "id": "stellar",
+      "line": "A smaller black hole can tear you apart before you cross.",
+      "prompt": "Close view of a compact small jet-black circle with a hot narrow amber rim in deep space, a narrow stream of plasma curves in from one side, extreme contrast with a completely black circular shadow, realistic astrophotography",
+      "seed": 429,
+      "move": "push",
+      "emphasis": [
+        "smaller",
+        "before"
+      ],
+      "startMs": 19407,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 19480,
+          "endMs": 19524,
+          "emphasis": false
+        },
+        {
+          "text": "smaller",
+          "startMs": 19611,
+          "endMs": 20002,
+          "emphasis": true
+        },
+        {
+          "text": "black",
+          "startMs": 20068,
+          "endMs": 20350,
+          "emphasis": false
+        },
+        {
+          "text": "hole",
+          "startMs": 20394,
+          "endMs": 20655,
+          "emphasis": false
+        },
+        {
+          "text": "can",
+          "startMs": 20698,
+          "endMs": 20828,
+          "emphasis": false
+        },
+        {
+          "text": "tear",
+          "startMs": 20894,
+          "endMs": 21133,
+          "emphasis": false
+        },
+        {
+          "text": "you",
+          "startMs": 21176,
+          "endMs": 21242,
+          "emphasis": false
+        },
+        {
+          "text": "apart",
+          "startMs": 21285,
+          "endMs": 21676,
+          "emphasis": false
+        },
+        {
+          "text": "before",
+          "startMs": 21720,
+          "endMs": 21916,
+          "emphasis": true
+        },
+        {
+          "text": "you",
+          "startMs": 21959,
+          "endMs": 22046,
+          "emphasis": false
+        },
+        {
+          "text": "cross.",
+          "startMs": 22111,
+          "endMs": 23046,
+          "emphasis": false
+        }
+      ],
+      "endMs": 23146,
+      "animation": {
+        "plate": "stellar.mp4",
+        "plateCamera": {
+          "scale": 1.1,
+          "x": 0.021,
+          "y": -0.028,
+          "inclination": 0.23,
+          "inclinationSweep": -0.05,
+          "roll": 0.43,
+          "rollSweep": -0.17,
+          "emission": 0.78,
+          "tint": [
+            1,
+            0.73,
+            0.63
+          ],
+          "orbit": 0.44
+        },
+        "effect": "inflow",
+        "matterSpeed": 1.4,
+        "blendMs": 180
+      }
+    },
+    {
+      "id": "giant",
+      "line": "A supermassive one might let you cross intact.",
+      "prompt": "A colossal black hole with a huge completely black shadow, a distinctive thin amber photon ring separated from swirling hot galaxy gas surrounding it, very deep black center, realistic space photograph, observing a black hole from far away",
+      "seed": 716,
+      "move": "pull",
+      "emphasis": [
+        "supermassive",
+        "intact"
+      ],
+      "startMs": 23146,
+      "words": [
+        {
+          "text": "A",
+          "startMs": 23220,
+          "endMs": 23264,
+          "emphasis": false
+        },
+        {
+          "text": "supermassive",
+          "startMs": 23350,
+          "endMs": 24046,
+          "emphasis": true
+        },
+        {
+          "text": "one",
+          "startMs": 24090,
+          "endMs": 24264,
+          "emphasis": false
+        },
+        {
+          "text": "might",
+          "startMs": 24307,
+          "endMs": 24481,
+          "emphasis": false
+        },
+        {
+          "text": "let",
+          "startMs": 24525,
+          "endMs": 24612,
+          "emphasis": false
+        },
+        {
+          "text": "you",
+          "startMs": 24655,
+          "endMs": 24720,
+          "emphasis": false
+        },
+        {
+          "text": "cross",
+          "startMs": 24785,
+          "endMs": 25133,
+          "emphasis": false
+        },
+        {
+          "text": "intact.",
+          "startMs": 25199,
+          "endMs": 26177,
+          "emphasis": true
+        }
+      ],
+      "endMs": 26168,
+      "shadowGrade": [
+        0.503,
+        0.49,
+        0.195,
+        0.158,
+        0.035
+      ],
+      "animation": {
+        "plate": "giant.mp4",
+        "plateCamera": {
+          "scale": 0.81,
+          "y": -0.04,
+          "inclination": 0.24,
+          "inclinationSweep": 0.13,
+          "roll": -0.41,
+          "rollSweep": 0.14,
+          "stars": 1.6,
+          "emission": 0.86,
+          "tint": [
+            1,
+            1.12,
+            1.34
+          ],
+          "orbit": 0.35
+        },
+        "effect": "curvature",
+        "matterSpeed": 0.65,
+        "blendMs": 220
+      }
+    },
+    {
+      "id": "horizon",
+      "line": "There's no wall at the event horizon.",
+      "prompt": "Extreme oblique close-up of a thin curved orange light rim at the edge of a gigantic black hole shadow, much of image is deep negative black space, distant stars, an intangible horizon",
+      "seed": 1475,
+      "move": "orbit",
+      "emphasis": [
+        "no wall",
+        "event horizon"
+      ],
+      "startMs": 26168,
+      "words": [
+        {
+          "text": "There's",
+          "startMs": 26242,
+          "endMs": 26394,
+          "emphasis": false
+        },
+        {
+          "text": "no",
+          "startMs": 26460,
+          "endMs": 26633,
+          "emphasis": true
+        },
+        {
+          "text": "wall",
+          "startMs": 26742,
+          "endMs": 27090,
+          "emphasis": true
+        },
+        {
+          "text": "at",
+          "startMs": 27134,
+          "endMs": 27177,
+          "emphasis": false
+        },
+        {
+          "text": "the",
+          "startMs": 27221,
+          "endMs": 27307,
+          "emphasis": false
+        },
+        {
+          "text": "event",
+          "startMs": 27351,
+          "endMs": 27590,
+          "emphasis": true
+        },
+        {
+          "text": "horizon.",
+          "startMs": 27634,
+          "endMs": 28655,
+          "emphasis": true
+        }
+      ],
+      "endMs": 28690,
+      "animation": {
+        "effect": "horizon",
+        "placement": [
+          0.48,
+          0.46
+        ],
+        "labels": [
+          "EVENT HORIZON",
+          "ILLUSTRATIVE CROSS SECTION"
+        ],
+        "blendMs": 175
+      }
+    },
+    {
+      "id": "no-return",
+      "line": "But once inside, even light can't get back out.",
+      "prompt": "Conceptual astrophysics illustration of a small thin warm beam curving inward toward deep black central negative space, sparse copper arcs, minimal near-black image, clearly abstract",
+      "seed": 1542,
+      "move": "rush",
+      "emphasis": [
+        "even light",
+        "can't"
+      ],
+      "startMs": 28690,
+      "words": [
+        {
+          "text": "But",
+          "startMs": 28764,
+          "endMs": 28851,
+          "emphasis": false
+        },
+        {
+          "text": "once",
+          "startMs": 28895,
+          "endMs": 29112,
+          "emphasis": false
+        },
+        {
+          "text": "inside,",
+          "startMs": 29156,
+          "endMs": 29916,
+          "emphasis": false
+        },
+        {
+          "text": "even",
+          "startMs": 29982,
+          "endMs": 30221,
+          "emphasis": true
+        },
+        {
+          "text": "light",
+          "startMs": 30286,
+          "endMs": 30525,
+          "emphasis": true
+        },
+        {
+          "text": "can't",
+          "startMs": 30590,
+          "endMs": 30786,
+          "emphasis": true
+        },
+        {
+          "text": "get",
+          "startMs": 30830,
+          "endMs": 30960,
+          "emphasis": false
+        },
+        {
+          "text": "back",
+          "startMs": 31004,
+          "endMs": 31243,
+          "emphasis": false
+        },
+        {
+          "text": "out.",
+          "startMs": 31286,
+          "endMs": 32025,
+          "emphasis": false
+        }
+      ],
+      "endMs": 32125,
+      "animation": {
+        "effect": "light-cone",
+        "placement": [
+          0.5,
+          0.45
+        ],
+        "labels": [
+          "INWARD LIGHT",
+          "OUTWARD-DIRECTED LIGHT"
+        ],
+        "blendMs": 160
+      }
+    },
+    {
+      "id": "signal",
+      "line": "From far away, your friend sees your signal slow.",
+      "prompt": "Cinematic close shot of the side of a single large radio telescope dish silhouetted against dense stars, pointing out into deep space, dark warm rim light, natural structure, no text",
+      "seed": 1666,
+      "move": "pull",
+      "emphasis": [
+        "signal",
+        "slow"
+      ],
+      "startMs": 32125,
+      "words": [
+        {
+          "text": "From",
+          "startMs": 32199,
+          "endMs": 32352,
+          "emphasis": false
+        },
+        {
+          "text": "far",
+          "startMs": 32417,
+          "endMs": 32634,
+          "emphasis": false
+        },
+        {
+          "text": "away,",
+          "startMs": 32678,
+          "endMs": 33004,
+          "emphasis": false
+        },
+        {
+          "text": "your",
+          "startMs": 33047,
+          "endMs": 33134,
+          "emphasis": false
+        },
+        {
+          "text": "friend",
+          "startMs": 33199,
+          "endMs": 33439,
+          "emphasis": false
+        },
+        {
+          "text": "sees",
+          "startMs": 33526,
+          "endMs": 33765,
+          "emphasis": false
+        },
+        {
+          "text": "your",
+          "startMs": 33808,
+          "endMs": 33895,
+          "emphasis": false
+        },
+        {
+          "text": "signal",
+          "startMs": 33982,
+          "endMs": 34287,
+          "emphasis": true
+        },
+        {
+          "text": "slow.",
+          "startMs": 34373,
+          "endMs": 35134,
+          "emphasis": true
+        }
+      ],
+      "endMs": 35161,
+      "animation": {
+        "effect": "receiver",
+        "placement": [
+          0.51,
+          0.36
+        ],
+        "blendMs": 120
+      }
+    },
+    {
+      "id": "redshift",
+      "line": "It grows redder, then fades from view.",
+      "prompt": "A subtle dim red pulse and concentric crimson light arcs receding into a black star field, a single red light point almost disappearing, conceptual optical long exposure, no textual graphics",
+      "seed": 1716,
+      "move": "pull",
+      "emphasis": [
+        "redder",
+        "fades"
+      ],
+      "startMs": 35161,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 35234,
+          "endMs": 35300,
+          "emphasis": false
+        },
+        {
+          "text": "grows",
+          "startMs": 35343,
+          "endMs": 35648,
+          "emphasis": false
+        },
+        {
+          "text": "redder,",
+          "startMs": 35735,
+          "endMs": 36256,
+          "emphasis": true
+        },
+        {
+          "text": "then",
+          "startMs": 36300,
+          "endMs": 36474,
+          "emphasis": false
+        },
+        {
+          "text": "fades",
+          "startMs": 36582,
+          "endMs": 36930,
+          "emphasis": true
+        },
+        {
+          "text": "from",
+          "startMs": 36974,
+          "endMs": 37104,
+          "emphasis": false
+        },
+        {
+          "text": "view.",
+          "startMs": 37169,
+          "endMs": 37930,
+          "emphasis": false
+        }
+      ],
+      "endMs": 37922,
+      "animation": {
+        "effect": "redshift",
+        "placement": [
+          0.5,
+          0.5
+        ],
+        "labels": [
+          "LOWER FREQUENCY",
+          "FADING SIGNAL"
+        ],
+        "blendMs": 160
+      }
+    },
+    {
+      "id": "clock",
+      "line": "On your clock, the fall takes a finite time.",
+      "prompt": "Portrait photograph of an astronaut from chest up behind a reflective bronze visor, helmet tilted down toward wrist out of frame, soft white reflections, space backdrop, black suit details",
+      "seed": 1894,
+      "move": "push",
+      "emphasis": [
+        "finite time"
+      ],
+      "startMs": 37922,
+      "words": [
+        {
+          "text": "On",
+          "startMs": 37996,
+          "endMs": 38083,
+          "emphasis": false
+        },
+        {
+          "text": "your",
+          "startMs": 38126,
+          "endMs": 38213,
+          "emphasis": false
+        },
+        {
+          "text": "clock,",
+          "startMs": 38278,
+          "endMs": 38691,
+          "emphasis": false
+        },
+        {
+          "text": "the",
+          "startMs": 38713,
+          "endMs": 38778,
+          "emphasis": false
+        },
+        {
+          "text": "fall",
+          "startMs": 38865,
+          "endMs": 39148,
+          "emphasis": false
+        },
+        {
+          "text": "takes",
+          "startMs": 39191,
+          "endMs": 39409,
+          "emphasis": false
+        },
+        {
+          "text": "a",
+          "startMs": 39431,
+          "endMs": 39474,
+          "emphasis": false
+        },
+        {
+          "text": "finite",
+          "startMs": 39561,
+          "endMs": 39952,
+          "emphasis": true
+        },
+        {
+          "text": "time.",
+          "startMs": 40018,
+          "endMs": 40909,
+          "emphasis": true
+        }
+      ],
+      "endMs": 41009,
+      "animation": {
+        "effect": "comparison",
+        "placement": [
+          0.5,
+          0.56
+        ],
+        "labels": [
+          "ONBOARD WATCH",
+          "RECEIVED SIGNAL"
+        ],
+        "blendMs": 190
+      }
+    },
+    {
+      "id": "inward",
+      "line": "In Einstein's simplest model, every future path leads inward.",
+      "prompt": "Abstract illustration of long faint copper lines curving inward through dark void to disappear in blackness, soft glowing directional filaments, empty space, no tunnel exit, no bright portal",
+      "seed": 1964,
+      "move": "orbit",
+      "emphasis": [
+        "every",
+        "inward"
+      ],
+      "startMs": 41009,
+      "words": [
+        {
+          "text": "In",
+          "startMs": 41083,
+          "endMs": 41192,
+          "emphasis": false
+        },
+        {
+          "text": "Einstein's",
+          "startMs": 41279,
+          "endMs": 41887,
+          "emphasis": false
+        },
+        {
+          "text": "simplest",
+          "startMs": 41974,
+          "endMs": 42431,
+          "emphasis": false
+        },
+        {
+          "text": "model,",
+          "startMs": 42474,
+          "endMs": 42866,
+          "emphasis": false
+        },
+        {
+          "text": "every",
+          "startMs": 42909,
+          "endMs": 43127,
+          "emphasis": true
+        },
+        {
+          "text": "future",
+          "startMs": 43214,
+          "endMs": 43518,
+          "emphasis": false
+        },
+        {
+          "text": "path",
+          "startMs": 43583,
+          "endMs": 43909,
+          "emphasis": false
+        },
+        {
+          "text": "leads",
+          "startMs": 43975,
+          "endMs": 44257,
+          "emphasis": false
+        },
+        {
+          "text": "inward.",
+          "startMs": 44322,
+          "endMs": 45149,
+          "emphasis": true
+        }
+      ],
+      "endMs": 45136,
+      "animation": {
+        "effect": "light-cone",
+        "placement": [
+          0.5,
+          0.43
+        ],
+        "labels": [
+          "INWARD LIGHT",
+          "OUTWARD-DIRECTED LIGHT"
+        ],
+        "blendMs": 180
+      }
+    },
+    {
+      "id": "singularity",
+      "line": "His equations predict a singularity.",
+      "prompt": "Conceptual astronomy visual, a very fine tangle of shimmering warm curves converges toward one dark vanishing point, dramatic black negative space, metallic copper thin light traces, no globe",
+      "seed": 2057,
+      "move": "push",
+      "emphasis": [
+        "singularity"
+      ],
+      "startMs": 45136,
+      "words": [
+        {
+          "text": "His",
+          "startMs": 45210,
+          "endMs": 45340,
+          "emphasis": false
+        },
+        {
+          "text": "equations",
+          "startMs": 45383,
+          "endMs": 46014,
+          "emphasis": false
+        },
+        {
+          "text": "predict",
+          "startMs": 46057,
+          "endMs": 46405,
+          "emphasis": false
+        },
+        {
+          "text": "a",
+          "startMs": 46449,
+          "endMs": 46492,
+          "emphasis": false
+        },
+        {
+          "text": "singularity.",
+          "startMs": 46579,
+          "endMs": 47710,
+          "emphasis": true
+        }
+      ],
+      "endMs": 47701,
+      "animation": {
+        "effect": "converge",
+        "placement": [
+          0.51,
+          0.43
+        ],
+        "labels": [
+          "CLASSICAL PREDICTION"
+        ],
+        "blendMs": 210
+      }
+    },
+    {
+      "id": "unknown",
+      "line": "What actually happens there? Physics still can't tell us.",
+      "prompt": "Silent deep black outer space, almost featureless darkness with sparse distant warm white stars around a vague huge dark circular silhouette, somber astronomical view, a hint of dim gold along one edge",
+      "seed": 2331,
+      "move": "pull",
+      "emphasis": [
+        "physics",
+        "can't tell us"
+      ],
+      "startMs": 47701,
+      "words": [
+        {
+          "text": "What",
+          "startMs": 47775,
+          "endMs": 47905,
+          "emphasis": false
+        },
+        {
+          "text": "actually",
+          "startMs": 47971,
+          "endMs": 48340,
+          "emphasis": false
+        },
+        {
+          "text": "happens",
+          "startMs": 48384,
+          "endMs": 48732,
+          "emphasis": false
+        },
+        {
+          "text": "there?",
+          "startMs": 48775,
+          "endMs": 49319,
+          "emphasis": false
+        },
+        {
+          "text": "Physics",
+          "startMs": 49406,
+          "endMs": 49688,
+          "emphasis": true
+        },
+        {
+          "text": "still",
+          "startMs": 49754,
+          "endMs": 50036,
+          "emphasis": false
+        },
+        {
+          "text": "can't",
+          "startMs": 50101,
+          "endMs": 50297,
+          "emphasis": true
+        },
+        {
+          "text": "tell",
+          "startMs": 50362,
+          "endMs": 50558,
+          "emphasis": true
+        },
+        {
+          "text": "us.",
+          "startMs": 50601,
+          "endMs": 51319,
+          "emphasis": true
+        }
+      ],
+      "endMs": 52167,
+      "animation": {
+        "effect": "recede",
+        "placement": [
+          0.5,
+          0.48
+        ],
+        "strength": 0.65,
+        "blendMs": 240
+      }
+    }
+  ],
+  "chapters": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "soundCues": [
+    {
+      "shot": 0,
+      "type": "impact"
+    },
+    {
+      "shot": 3,
+      "type": "sweep"
+    },
+    {
+      "shot": 6,
+      "type": "impact"
+    },
+    {
+      "shot": 10,
+      "type": "hush"
+    },
+    {
+      "shot": 13,
+      "type": "signal"
+    },
+    {
+      "shot": 16,
+      "type": "sweep"
+    }
+  ],
+  "sources": [
+    "https://science.nasa.gov/universe/black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+    "https://science.nasa.gov/apod/frequently-asked-questions-faqs-on-black-holes/",
+    "https://science.nasa.gov/universe/black-holes/what-happens-when-something-gets-too-close-to-a-black-hole/"
+  ],
+  "audio": "motion/mix.wav",
+  "openingSeconds": 1.72,
+  "narrationSpeed": 1.15
+}

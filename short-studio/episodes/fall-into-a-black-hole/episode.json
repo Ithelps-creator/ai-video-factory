@@ -1,0 +1,256 @@
+{
+  "slug": "fall-into-a-black-hole",
+  "title": [
+    "Fall into",
+    "a black hole?"
+  ],
+  "duration": 60,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "voice": "am_michael",
+  "palette": "#ffb56b",
+  "visualStyle": "cinematic science documentary film still, portrait composition, realistic photography, charcoal black shadows, subdued copper amber light, subtle film texture, no text or logos",
+  "shots": [
+    {
+      "id": "plunge",
+      "line": "You fall into a black hole.",
+      "prompt": "Cinematic wide astronomical still, a perfectly black circular black hole silhouette with a thin copper orange ring around the black center, centered at middle of frame, bare dark space and a few stars around the ring, realistic astrophotography, strong contrast, photographic",
+      "seed": 429,
+      "move": "rush",
+      "emphasis": [
+        "black hole"
+      ],
+      "foreground": "astronaut.png"
+    },
+    {
+      "id": "witness",
+      "line": "Your friend never sees you cross.",
+      "prompt": "Inside dark orbital spacecraft control room, a silhouetted astronaut in left foreground looks through a round window at a pitch black space with tiny orange ring in the distance, spaceship interior fills foreground, clean engineering surfaces, only one person",
+      "seed": 856,
+      "move": "pull",
+      "emphasis": [
+        "never"
+      ]
+    },
+    {
+      "id": "watch",
+      "line": "But your own watch keeps ticking.",
+      "prompt": "Macro documentary photo of a simple round analog wristwatch secured over a white astronaut glove, amber edge lighting, shallow depth of field, cropped centered timepiece, black outer space beyond",
+      "seed": 6077,
+      "move": "drift",
+      "emphasis": [
+        "watch"
+      ]
+    },
+    {
+      "id": "bent-sky",
+      "line": "First, gravity bends the sky around you.",
+      "prompt": "Astrophotography of gravitational lensing, sparse pinpoint stars appear stretched into concentric warped thin pale arcs over a completely black round center, black hole and warped stars only, subtle copper glints on blue black night sky, no planets, no astronauts",
+      "seed": 2115,
+      "move": "orbit",
+      "emphasis": [
+        "gravity",
+        "bends"
+      ]
+    },
+    {
+      "id": "disk",
+      "line": "Light from the disk's far side arches into view.",
+      "prompt": "Astrophysical visualization of a black hole like Interstellar, round black event horizon in the middle, glowing thin white-gold disk crossing horizontally, gravitational lensing bends light in a bright arc over and under the black sphere, sparse stars, black space, cinematic",
+      "seed": 311,
+      "move": "drift",
+      "emphasis": [
+        "far side",
+        "arches"
+      ],
+      "rawPrompt": true
+    },
+    {
+      "id": "tidal",
+      "line": "Then gravity pulls harder on your feet than your head.",
+      "prompt": "Full body view of a lone white-suited astronaut floating feet down in outer space, seen from behind and above, boots toward amber light from remote black hole, centered vertical silhouette, natural anatomy",
+      "seed": 9537,
+      "move": "push",
+      "emphasis": [
+        "feet",
+        "head"
+      ]
+    },
+    {
+      "id": "stretch",
+      "line": "You stretch lengthwise and squeeze sideways.",
+      "prompt": "Vertical narrow filaments of amber light drawn out into long fine strands, thin vertically stretched stream of glowing gas against black space, abstract visualization of a tidal stretching force, no human body",
+      "seed": 1198,
+      "move": "rush",
+      "emphasis": [
+        "lengthwise",
+        "sideways"
+      ]
+    },
+    {
+      "id": "spaghetti",
+      "line": "That's spaghettification.",
+      "prompt": "Closeup of tapered parallel golden plasma filaments stretching and streaming into black space, sharp longitudinal light fibers, subtle arcs, low-key photography, no human body",
+      "seed": 1259,
+      "move": "drift",
+      "emphasis": [
+        "spaghettification"
+      ]
+    },
+    {
+      "id": "stellar",
+      "line": "A smaller black hole can tear you apart before you cross.",
+      "prompt": "Close view of a compact small jet-black circle with a hot narrow amber rim in deep space, a narrow stream of plasma curves in from one side, extreme contrast with a completely black circular shadow, realistic astrophotography",
+      "seed": 429,
+      "move": "push",
+      "emphasis": [
+        "smaller",
+        "before"
+      ]
+    },
+    {
+      "id": "giant",
+      "line": "A supermassive one might let you cross intact.",
+      "prompt": "A colossal black hole with a huge completely black shadow, a distinctive thin amber photon ring separated from swirling hot galaxy gas surrounding it, very deep black center, realistic space photograph, observing a black hole from far away",
+      "seed": 716,
+      "move": "pull",
+      "emphasis": [
+        "supermassive",
+        "intact"
+      ],
+      "shadowGrade": [
+        0.503,
+        0.49,
+        0.195,
+        0.158,
+        0.035
+      ]
+    },
+    {
+      "id": "horizon",
+      "line": "There's no wall at the event horizon.",
+      "prompt": "Extreme oblique close-up of a thin curved orange light rim at the edge of a gigantic black hole shadow, much of image is deep negative black space, distant stars, an intangible horizon",
+      "seed": 1475,
+      "move": "orbit",
+      "emphasis": [
+        "no wall",
+        "event horizon"
+      ]
+    },
+    {
+      "id": "no-return",
+      "line": "But once inside, even light can't get back out.",
+      "prompt": "Conceptual astrophysics illustration of a small thin warm beam curving inward toward deep black central negative space, sparse copper arcs, minimal near-black image, clearly abstract",
+      "seed": 1542,
+      "move": "rush",
+      "emphasis": [
+        "even light",
+        "can't"
+      ]
+    },
+    {
+      "id": "signal",
+      "line": "From far away, your friend sees your signal slow.",
+      "prompt": "Cinematic close shot of the side of a single large radio telescope dish silhouetted against dense stars, pointing out into deep space, dark warm rim light, natural structure, no text",
+      "seed": 1666,
+      "move": "pull",
+      "emphasis": [
+        "signal",
+        "slow"
+      ]
+    },
+    {
+      "id": "redshift",
+      "line": "It grows redder, then fades from view.",
+      "prompt": "A subtle dim red pulse and concentric crimson light arcs receding into a black star field, a single red light point almost disappearing, conceptual optical long exposure, no textual graphics",
+      "seed": 1716,
+      "move": "pull",
+      "emphasis": [
+        "redder",
+        "fades"
+      ]
+    },
+    {
+      "id": "clock",
+      "line": "On your clock, the fall takes a finite time.",
+      "prompt": "Portrait photograph of an astronaut from chest up behind a reflective bronze visor, helmet tilted down toward wrist out of frame, soft white reflections, space backdrop, black suit details",
+      "seed": 1894,
+      "move": "push",
+      "emphasis": [
+        "finite time"
+      ]
+    },
+    {
+      "id": "inward",
+      "line": "In Einstein's simplest model, every future path leads inward.",
+      "prompt": "Abstract illustration of long faint copper lines curving inward through dark void to disappear in blackness, soft glowing directional filaments, empty space, no tunnel exit, no bright portal",
+      "seed": 1964,
+      "move": "orbit",
+      "emphasis": [
+        "every",
+        "inward"
+      ]
+    },
+    {
+      "id": "singularity",
+      "line": "His equations predict a singularity.",
+      "prompt": "Conceptual astronomy visual, a very fine tangle of shimmering warm curves converges toward one dark vanishing point, dramatic black negative space, metallic copper thin light traces, no globe",
+      "seed": 2057,
+      "move": "push",
+      "emphasis": [
+        "singularity"
+      ]
+    },
+    {
+      "id": "unknown",
+      "line": "What actually happens there? Physics still can't tell us.",
+      "prompt": "Silent deep black outer space, almost featureless darkness with sparse distant warm white stars around a vague huge dark circular silhouette, somber astronomical view, a hint of dim gold along one edge",
+      "seed": 2331,
+      "move": "pull",
+      "emphasis": [
+        "physics",
+        "can't tell us"
+      ]
+    }
+  ],
+  "chapters": [
+    0,
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "soundCues": [
+    {
+      "shot": 0,
+      "type": "impact"
+    },
+    {
+      "shot": 3,
+      "type": "sweep"
+    },
+    {
+      "shot": 6,
+      "type": "impact"
+    },
+    {
+      "shot": 10,
+      "type": "hush"
+    },
+    {
+      "shot": 13,
+      "type": "signal"
+    },
+    {
+      "shot": 16,
+      "type": "sweep"
+    }
+  ],
+  "sources": [
+    "https://science.nasa.gov/universe/black-holes/new-nasa-black-hole-visualization-takes-viewers-beyond-the-brink/",
+    "https://science.nasa.gov/apod/frequently-asked-questions-faqs-on-black-holes/",
+    "https://science.nasa.gov/universe/black-holes/what-happens-when-something-gets-too-close-to-a-black-hole/"
+  ]
+}

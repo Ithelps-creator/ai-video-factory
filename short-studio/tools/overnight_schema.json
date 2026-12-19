@@ -1,0 +1,14 @@
+{
+  "type":"object",
+  "additionalProperties":false,
+  "properties":{
+    "outcome":{"type":"string","enum":["progress","blocked","complete"]},
+    "improvements":{"type":"array","items":{"type":"string"}},
+    "modified_files":{"type":"array","items":{"type":"string"}},
+    "tests":{"type":"array","items":{"type":"string"}},
+    "sample_videos":{"type":"array","items":{"type":"string"}},
+    "unresolved":{"type":"array","items":{"type":"string"}},
+    "next_steps":{"type":"array","items":{"type":"string"}}
+  },
+  "required":["outcome","improvements","modified_files","tests","sample_videos","unresolved","next_steps"]
+}

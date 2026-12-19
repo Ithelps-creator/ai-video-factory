@@ -1,0 +1,143 @@
+[
+  {
+    "name": "host-count-is-not-distribution",
+    "question": "What is the normal distribution of male humans globally?",
+    "row": {
+      "title": "Population, male",
+      "url": "https://data.worldbank.org/indicator/SP.POP.TOTL.MA.IN",
+      "text": "World aggregate, 2024: Population, male = 4.09304e+09."
+    },
+    "expected": false,
+    "reason": "evidence-type"
+  },
+  {
+    "name": "host-monocots",
+    "question": "What biological mechanisms sustain male human fertility?",
+    "row": {
+      "title": "Reproductive phasiRNAs in monocots: Emerging regulators of anther development and male fertility.",
+      "url": "https://europepmc.org/article/MED/42962537",
+      "text": "Perturbations of phasiRNA cause male sterility, underscoring the role of reproductive phasiRNAs in male fertility."
+    },
+    "expected": false,
+    "reason": "subject-identity"
+  },
+  {
+    "name": "host-labor-mobility",
+    "question": "What systems depend on male human labor?",
+    "row": {
+      "title": "Determinants of male labor mobility",
+      "url": "https://doi.org/10.2307/2060638",
+      "text": "Abstract This study is concerned with male labor mobility in 84 urban labor markets."
+    },
+    "expected": false,
+    "reason": "relationship"
+  },
+  {
+    "name": "biology-answer",
+    "question": "What pollinates flowering plants?",
+    "row": {
+      "title": "Bee visits to blossoms",
+      "text": "Bees move pollen between blossoms while collecting nectar."
+    },
+    "expected": true
+  },
+  {
+    "name": "biology-distractor",
+    "question": "What pollinates flowering plants?",
+    "row": {
+      "title": "Mouse tissues",
+      "text": "Laboratory mice regulate glucose using hormones released by pancreatic cells."
+    },
+    "expected": false
+  },
+  {
+    "name": "physics-answer",
+    "question": "How fast does light travel in a vacuum?",
+    "row": {
+      "title": "Speed of light",
+      "text": "The speed of light in vacuum is 299792458 metres per second."
+    },
+    "expected": true
+  },
+  {
+    "name": "physics-distractor",
+    "question": "How fast does light travel in a vacuum?",
+    "row": {
+      "title": "Speed of light defined",
+      "text": "The speed of light is the rate at which electromagnetic radiation propagates through a vacuum."
+    },
+    "expected": false
+  },
+  {
+    "name": "economics-answer",
+    "question": "What outputs depend on employment in agricultural supply chains?",
+    "row": {
+      "title": "Farm labour",
+      "text": "Farm labour supplies the harvesting and packing work needed to deliver fresh produce."
+    },
+    "expected": true
+  },
+  {
+    "name": "economics-distractor",
+    "question": "What outputs depend on employment in agricultural supply chains?",
+    "row": {
+      "title": "Agricultural labour sample",
+      "text": "This study examines employment in agricultural supply chains and surveyed 215 farm workers in 2022."
+    },
+    "expected": false
+  },
+  {
+    "name": "history-answer",
+    "question": "What changed after the invention of movable type?",
+    "row": {
+      "title": "Printing history",
+      "text": "Movable type made it possible to reuse individual letters and produce multiple copies of a book."
+    },
+    "expected": true
+  },
+  {
+    "name": "history-distractor",
+    "question": "What changed after the invention of movable type?",
+    "row": {
+      "title": "Printing literature review",
+      "text": "This article focuses on the invention of movable type in early modern Europe."
+    },
+    "expected": false
+  },
+  {
+    "name": "earth-answer",
+    "question": "How do rivers deposit sediment?",
+    "row": {
+      "title": "River depositional processes",
+      "text": "When water slows, sediment settles and can accumulate in bars along the river bed."
+    },
+    "expected": true
+  },
+  {
+    "name": "earth-distractor",
+    "question": "How do rivers deposit sediment?",
+    "row": {
+      "title": "River sediment study",
+      "text": "This study investigates sediment deposition in rivers and analyses six channels."
+    },
+    "expected": false
+  },
+  {
+    "name": "geography-near-miss",
+    "question": "How many people live in the world?",
+    "row": {
+      "title": "United States census",
+      "text": "In 2020, the United States counted 331 million people."
+    },
+    "expected": false
+  },
+  {
+    "name": "geography-match",
+    "question": "How many people live in the world?",
+    "row": {
+      "title": "World population estimate",
+      "text": "The world population reached 8 billion people in 2022."
+    },
+    "expected": true
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "seed": 1549,
+  "rings": 2000,
+  "inner": 249,
+  "chamber": 369,
+  "chamber_restitution": 0.993,
+  "orientation": 1.7588939754367925,
+  "ripple": 0.12,
+  "pitch": 3.35,
+  "stroke": 0.82,
+  "pellet": 1.2,
+  "spin": 0.65,
+  "gap": 1.4,
+  "twist": 0.000787863664903842,
+  "spring": 3,
+  "feed_response": 100,
+  "feed_limit": 1200,
+  "restitution": 0.995,
+  "gravity": 2650,
+  "drag": 0,
+  "air_drag": 1.8e-05,
+  "step_hz": 960,
+  "balls": [
+    [
+      -72,
+      -34,
+      635,
+      -725
+    ]
+  ],
+  "arc_color": [
+    252,
+    40,
+    124
+  ],
+  "pellet_colors": [
+    [
+      255,
+      118,
+      208
+    ],
+    [
+      103,
+      255,
+      234
+    ]
+  ],
+  "field_radius": 230,
+  "field_stiffness": 0,
+  "edge_jitter": 0.029,
+  "width_jitter": 0.029
+}

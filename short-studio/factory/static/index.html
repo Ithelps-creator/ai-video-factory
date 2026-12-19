@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Video Factory</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script><script defer src="/publisher.js"></script><link rel="stylesheet" href="/physics.css?v=target-sync-1"><script defer src="/physics.js?v=target-sync-1"></script><script defer src="/reverb.js"></script></head>
+<body>
+<aside class="rail">
+  <a href="/" class="brand"><span class="mark">◩</span><span>Video Factory<small>LOCAL STUDIO</small></span></a>
+  <nav aria-label="Workspace"><button data-view="create" class="selected">＋ <span>Create video</span></button><button data-view="library">▤ <span>Video library</span></button><button data-view="editor">≡ <span>Scene editor</span></button><button data-view="physics">◉ <span>Physics Animation</span></button><button data-view="publisher">↗ <span>Publishing</span></button></nav>
+  <div class="device"><i></i> Local workspace</div>
+</aside>
+<main>
+<header><div class="eyebrow" id="crumb">WORKSPACE / CREATE</div><span class="format">1080 × 1920 <em>·</em> 30 FPS</span></header>
+<div class="workspace">
+<section id="create" class="view">
+  <h1>Create a video</h1><p class="lede">Start with a topic. The studio researches, writes, and renders the short on your Mac.</p>
+  <form id="form">
+   <label for="topic">Topic</label><input id="topic" name="topic" required maxlength="180" placeholder="What should the video explain?" autocomplete="off">
+   <label for="instructions">Additional direction <small>Optional</small></label><textarea id="instructions" name="instructions" maxlength="800" rows="3" placeholder="Audience, emphasis, or tone"></textarea>
+   <div class="settings">
+    <label>Intelligence<select name="intelligence"><option value="production">Entertainment first</option><option value="strict">Strict research</option></select></label>
+    <label>Duration<select name="duration"><option>45</option><option selected>50</option><option>55</option><option>60</option></select></label>
+    <label>Narration<select name="language"><option value="en-us">English · US</option><option value="en-gb">English · UK</option></select></label>
+    <label>Visual style<select name="style"><option value="cinematic">Cinematic education</option><option value="editorial">Editorial documentary</option><option value="archive">Museum archive</option></select></label>
+    <label>Voice speed<select name="speed"><option>1.00</option><option>1.05</option><option selected>1.15</option><option>1.25</option></select></label>
+   </div>
+   <div class="submit"><button class="primary" id="generate">Generate video <span>↗</span></button><p>Public references are retrieved online. Media generation runs locally.</p></div>
+  </form>
+</section>
+<section id="library" class="view" hidden>
+  <h1>Video library</h1><p class="lede">Play, download, and reopen your productions.</p><div id="videos"></div><div id="player"></div>
+</section>
+<section id="editor" class="view" hidden>
+  <h1>Scene editor</h1><p class="lede">Refine one scene and reuse the rest of the episode.</p><div id="scenes"></div>
+</section>
+<section id="physics" class="view" hidden>
+<div class="ps-toolbar"><h1>Physics Studio</h1><input id="ps-name" aria-label="Project name" maxlength="80"><select id="ps-projects" aria-label="Saved projects"></select><button id="ps-new">New project</button><button id="ps-save">Save</button><button id="ps-duplicate">Duplicate</button><button id="ps-delete">Delete</button><button id="ps-reset">Restore defaults</button><select id="ps-theme" aria-label="Appearance"><option value="dark">Dark</option><option value="light">Light</option><option value="system">System</option></select><button id="ps-export-open">Export…</button></div>
+<p id="ps-status" role="status"></p>
+<div class="ps-grid">
+<aside class="ps-stack ps-pane"><h2>Animation</h2><label>Simulation <select id="ps-engine"></select></label>
+<div id="ps-basic"></div><label><input id="ps-lock" type="checkbox"> Lock seed</label><button id="ps-variation">Generate New Variation</button>
+<details><summary>Advanced physics</summary><div id="ps-advanced"></div></details>
+<details open><summary>Seed search</summary><label>Target escape (s) <input id="ps-target" type="number" min=".1" max="85" step=".01" value="58"></label><label>Attempts <input id="ps-attempts" type="number" min="1" max="32" value="8"></label><button data-ps-job="search">Search seeds</button><div id="ps-candidates"></div></details></aside>
+<div class="ps-stage"><img hidden id="ps-still" alt="Physics framing preview"><video id="ps-video" controls playsinline hidden aria-label="Rendered physics preview"></video><audio id="ps-result-audio" controls hidden></audio>
+<div class="ps-tools"><button data-ps-job="motion">Motion preview</button><button data-ps-job="preview">Full preview</button><button data-ps-job="ending">Ending preview</button></div><div id="ps-comparison" hidden></div></div>
+<aside class="ps-stack ps-pane"><h2>Inspector</h2><label>Camera <select id="ps-camera"></select></label><label>Magnification <input type="range" id="ps-range" min=".7" max="1.45" step=".001"><input id="ps-scale" type="number" min=".7" max="1.45" step="any"></label>
+<div class="ps-tools"><button id="ps-camera-reset">Reset camera</button><button id="ps-compare">Compare cameras</button></div><p id="ps-camera-note"></p><div id="ps-colors"></div>
+<dialog id="ps-export"><form method="dialog"><button class="ps-dialog-close" aria-label="Close export settings">Close</button></form><h2>Export video</h2><div class="ps-stack"><label>Post-escape hold (s) <input id="ps-tail" type="number" min=".75" max="12" step=".05"></label><label>Resolution <select id="ps-height"><option value="480">270 × 480</option><option value="960">540 × 960</option><option value="1920">1080 × 1920</option></select></label>
+<label>Frame rate <select id="ps-fps"><option>30</option><option>60</option></select></label><label>Export filename <input id="ps-filename" maxlength="70" placeholder="Use project name"></label><label>Export location <select id="ps-collection"><option value="history">Render history</option><option value="project">Project export collection</option></select></label><button data-ps-job="render">Render MP4</button></div></dialog><button id="ps-cancel" disabled>Cancel active job</button></aside>
+</div>
+<div class="ps-bottom"><div id="ps-timeline-divider" class="ps-divider" role="separator" aria-label="Timeline height" aria-orientation="horizontal" tabindex="0" aria-valuemin="180" aria-valuemax="480" aria-valuenow="270"></div><div class="ps-tabs" role="group" aria-label="Editor panels"><button data-ps-tab="timeline" aria-pressed="true">Timeline</button><button data-ps-tab="sync" aria-pressed="false">Synchronization</button><button data-ps-tab="effects" aria-pressed="false">Reverb</button><button data-ps-tab="library" aria-pressed="false">Samples</button><button data-ps-tab="history" aria-pressed="false">Exports</button></div><div class="ps-bottom-body"><div class="ps-music ps-stack" data-ps-panel="timeline"><div class="ps-tools"><label id="ps-drop">Drop or choose music <input id="ps-upload" type="file" accept=".mp3,.wav,.m4a"></label><select id="ps-assets" aria-label="Uploaded music"></select><span id="ps-info"></span></div><div class="ps-wave-track"><div class="ps-track-name">Acoustics<label for="ps-timeline-zoom">Zoom</label><input id="ps-timeline-zoom" type="range" min="1" max="5" step=".25" value="1"></div><div id="ps-section-scroll"><div id="ps-section-edit"><div id="ps-ruler" aria-label="Drag to select an acoustic range"></div><canvas id="ps-segment-wave" height="34" aria-label="Selected segment waveform"></canvas><div id="ps-sections" aria-label="Acoustic timeline"></div><div id="ps-section-range" aria-hidden="true" hidden></div></div></div></div>
+<div class="ps-wave-track"><div class="ps-track-name">Music <output id="ps-playback-time">00:00.000</output></div><canvas id="ps-wave" height="84" aria-label="Audio waveform"></canvas></div><div class="ps-tools" id="ps-section-tools">
+<label>Section end (s) <input type="number" id="ps-section-end" min="0" step="any"></label>
+<button id="ps-section-split">Split at playhead</button><button id="ps-section-delete">Make muffled</button>
+<select id="ps-section-preset" aria-label="Section reverb"></select>
+<button id="ps-section-copy">Copy</button><button id="ps-section-paste">Paste effect</button><button id="ps-section-move">Move to playhead</button>
+<button id="ps-section-undo">Undo</button><button id="ps-section-redo">Redo</button>
+<button data-ps-job="arrangement-audition">Audition acoustic design</button>
+<label><input type="checkbox" id="ps-final-clearance"> Clear stack during last spacious section</label>
+<label>Final clearance (video seconds) <input type="number" step="any" min="0" id="ps-directed-time" placeholder="Auto"></label>
+<button data-ps-job="directed-preview">Generate directed preview</button>
+<button data-ps-job="directed">Export directed MP4</button>
+<small>Uses the selected music range and sections. Original V14 dynamics. Timing mismatches are marked for review and cannot be exported. Begin muffled.</small></div><audio id="ps-source" controls></audio>
+<div class="ps-tools"><label>Start (s) <input id="ps-start" type="number" min="0" step="any"></label><label>End (s) <input id="ps-end" type="number" min="0" step="any"></label><label>Duration <select id="ps-length"><option value="">Custom</option><option>15</option><option>30</option><option>50</option><option>60</option></select></label><label>Audition volume <input id="ps-volume" type="range" min="0" max="1" step=".01" value="1"></label><span id="ps-duration"></span></div>
+<div class="ps-tools"><label>Timing <select id="ps-sync"><option value="natural">Natural Escape</option><option value="align">Align Song to Escape</option><option value="search">Find Matching Simulation</option><option value="markers">Match music markers</option></select></label><label>Song climax (s) <input id="ps-climax" type="number" min="0" step=".001"></label><button id="ps-climax-now">Use playback position</button></div>
+<div class="ps-tools"><label>Acoustic preset <select id="ps-profile"></select></label><button id="ps-audio-reset">Reset acoustic controls</button><label>Collision effects <input id="ps-effects" type="range" min="0" max=".6" step=".01"></label></div>
+<details><summary>Acoustic settings</summary><div id="ps-audio-controls" class="ps-tools"></div></details><div class="ps-tools"><button data-ps-job="original">Original</button><button data-ps-job="muffled">Muffled</button><button data-ps-job="revealed">Hall</button><button data-ps-job="acoustic">Transition</button></div></div>
+<details id="ps-markers" class="ps-music" data-ps-panel="sync" hidden><summary>Music marker synchronization</summary>
+<p>Markers use song time. Drag them on the music waveform above or edit the values here.</p>
+<div class="ps-tools"><button id="ps-marker-add">Add marker at playback position</button>
+<label>Search budget <input id="ps-marker-budget" type="number" min="4" max="256" step="1" value="16"></label>
+<label><input type="checkbox" id="ps-offset-search"> Allow nearby music starts</label><button id="ps-marker-search">Continue improving</button><button id="ps-search-quick">Quick search</button><button id="ps-search-deep">Deep search</button><button id="ps-search-stop">Stop search</button></div>
+<div id="ps-marker-list"></div><div id="ps-marker-results" aria-live="polite"></div>
+</details>
+<details id="rv-panel" class="ps-music" data-ps-panel="effects" hidden><summary>Reverb Studio</summary>
+<div class="rv-grid">
+<div class="ps-stack">
+<label>Acoustic preset <select id="rv-preset"></select></label>
+<p id="rv-note" class="ps-note"></p>
+<div id="rv-basic" class="rv-fields"></div>
+<details><summary>Advanced reverb</summary><div id="rv-advanced" class="rv-fields"></div>
+<label>Transition curve <select id="rv-curve"><option value="cosine">Raised cosine</option><option value="smoothstep">Smoothstep</option><option value="linear">Linear</option></select></label>
+<label>Impulse response <select id="rv-ir"></select></label><label>Upload WAV impulse <input type="file" id="rv-ir-upload" accept=".wav"></label></details>
+<div class="ps-tools"><button id="rv-reset">Reset to preset</button><button id="rv-default">Restore production default</button></div>
+<details><summary>Custom presets</summary><label>Saved preset <select id="rv-custom"></select></label><label>Name <input id="rv-name" maxlength="80"></label>
+<div class="ps-tools"><button id="rv-save">Save new</button><button id="rv-update">Update saved</button><button id="rv-rename">Rename</button><button id="rv-duplicate">Duplicate</button><button id="rv-delete">Delete</button><button id="rv-export">Export JSON</button><label>Import JSON <input id="rv-import" type="file" accept=".json"></label></div></details>
+</div>
+<div class="ps-stack">
+<div class="ps-tools"><button id="rv-snapshot">Use current settings for B</button><span id="rv-b-label"></span></div>
+<label>Preview <select id="rv-mode"><option value="sync">Synchronized video</option><option value="transition">Acoustic transitions only</option><option value="hall">Hall only</option></select></label>
+<label>Existing video <select id="rv-clip"></select></label>
+<div class="ps-tools"><label>From (s) <input id="rv-start" type="number" min="0" max="85" step=".001" value="0"></label><label>To (s) <input id="rv-end" type="number" min=".5" max="100" step=".001" value="19.53"></label><button id="rv-render">Prepare A/B preview</button></div>
+<video id="rv-video" muted playsinline preload="metadata" hidden></video>
+<p id="rv-state" role="status">Prepare an audition using the selected music above.</p>
+<canvas id="rv-wave" height="74" aria-label="Audition waveform"></canvas>
+<input id="rv-seek" type="range" min="0" max="1" step=".01" value="0" aria-label="Preview playback position">
+<div class="ps-tools"><button id="rv-play" disabled>Play</button><button id="rv-A" disabled>A</button><button id="rv-B" disabled>B</button><button id="rv-Dry" disabled>Bypass reverb</button><label><input type="checkbox" id="rv-match" checked> Match audition levels</label></div>
+<div><label for="rv-decay">Impulse energy decay (dB)</label><canvas id="rv-decay" height="100" aria-label="Impulse energy decay"></canvas></div>
+</div>
+</div>
+</details>
+<details id="ps-gallery" class="ps-music" data-ps-panel="library" hidden><summary>Reverb sample gallery</summary>
+<div class="ps-tools"><label>Compare presets <select id="ps-gallery-select"></select></label>
+<button id="ps-gallery-refresh">Refresh list</button><button id="ps-gallery-play" disabled>Load sample</button><a id="ps-gallery-download" hidden download>Download MP4</a></div>
+<p id="ps-gallery-note" aria-live="polite"></p>
+<video id="ps-gallery-video" controls playsinline preload="none" hidden></video>
+</details>
+<div data-ps-panel="history" hidden><h2>Render history</h2><div class="ps-tools"><select id="ps-filter" aria-label="Filter renders"><option value="">All statuses</option><option>completed</option><option>failed</option><option>canceled</option><option>interrupted</option></select><label><input type="checkbox" id="ps-current"> Current project</label><button id="ps-clear">Clear failed temporary files</button></div><div id="ps-history"></div></div></div></div></section>
+<section id="publisher" class="view" hidden>
+  <h1>Publishing</h1>
+  <p class="lede">Review completed exports and approve the exact destinations.</p>
+  <div id="pub-accounts"></div>
+  <p>Connect accounts in Terminal with <code>tools.factory_publisher.connect</code>.</p>
+  <button id="pub-refresh" type="button" class="secondary">Refresh status</button>
+  <button id="pub-policy" type="button" class="secondary" aria-pressed="false">Scheduling disabled</button>
+  <h2 id="pub-discovery">Discovered exports</h2>
+  <div id="pub-videos"></div>
+  <fieldset id="pub-destinations">
+    <legend>Destinations</legend>
+    <label><input type="checkbox" value="instagram" checked> Instagram Reels</label>
+    <label><input type="checkbox" value="youtube" checked> YouTube Shorts</label>
+  </fieldset>
+  <label>Schedule in Asia/Kolkata <input id="pub-due" type="datetime-local"></label>
+  <label><input id="pub-archive" type="checkbox"> I approve the selected archived or experimental exports</label>
+  <label><input id="pub-visible" type="checkbox"> I approve public or unlisted sharing to these destinations and have checked rights and disclosures</label>
+  <button id="pub-approve" type="button" class="primary">Approve selected exports</button>
+  <p id="pub-message" role="status" aria-live="polite"></p>
+  <h2>Queue and publication history</h2>
+  <div id="pub-jobs"></div>
+  <div id="pub-top"></div>
+</section>
+<aside id="activity" aria-label="Generation progress">
+  <div class="eyebrow">PRODUCTION</div><h2 id="stage">Ready to generate</h2>
+  <div id="stats"></div><progress id="progress" value="0" max="7" hidden></progress>
+  <div id="assets"></div><p id="job-error" role="alert" hidden></p><p id="notice" role="alert"></p>
+  <div id="actions"></div>
+  <details id="logs"><summary>Generation log</summary><pre id="log">The log will appear when a job starts.</pre></details>
+</aside>
+</div>
+</main>
+</body></html>

@@ -1,0 +1,3 @@
+#!/bin/zsh
+set -eu
+exec "${AVF_PYTHON:-${0:A:h:h:h}/.venv/bin/python}" "${0:A:h}/overnight.py" "$@"
